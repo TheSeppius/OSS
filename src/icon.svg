@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A1E26"/><stop offset="1" stop-color="#0F1115"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/><g transform="translate(0 -96)">
+  <!-- cintura intorno alla vita -->
+  <path d="M-10 400 Q512 312 1034 400 L1034 520 Q512 432 -10 520 Z" fill="#E9ECF0"/>
+  <path d="M-10 428 Q512 340 1034 428 M-10 492 Q512 404 1034 492" stroke="#B8BFC9" stroke-width="6" fill="none"/>
+  <!-- code della cintura -->
+  <path d="M452 470 L300 900 L424 920 L540 500 Z" fill="#F2F3F5"/>
+  <path d="M572 470 L724 900 L600 920 L484 500 Z" fill="#E1E5EA"/>
+  <path d="M396 640 L362 742 M462 650 L430 752" stroke="#B8BFC9" stroke-width="6"/>
+  <!-- barra nera (tarja) sulla coda destra -->
+  <path d="M648 690 L688 802 L580 836 L546 730 Z" fill="#0F1115"/>
+  <path d="M640 712 L672 800 M612 722 L642 810" stroke="#3DD68C" stroke-width="12" stroke-linecap="round"/>
+  <!-- nodo -->
+  <rect x="404" y="338" width="216" height="196" rx="34" fill="#FFFFFF" transform="rotate(-6 512 436)"/>
+  <path d="M430 392 Q512 372 596 384 M430 476 Q512 456 596 468" stroke="#B8BFC9" stroke-width="6" fill="none" transform="rotate(-6 512 436)"/>
+</g></svg>

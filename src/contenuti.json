@@ -1,0 +1,3284 @@
+{
+  "meta": {
+    "titolo": "Curriculum fondamentali BJJ - cintura bianca",
+    "lingua": "it",
+    "versione": "1.0",
+    "note": "Contenuti scritti da istruttore. I video con 'verificato': true sono stati visti in risultati di ricerca reali (WebSearch o ricerca interna al canale YouTube) con titolo corrispondente alla tecnica; non sono stati visionati integralmente. Il canale italiano preferito è Meraki Dojo (https://www.youtube.com/@merakidojo), messo per primo dove esiste un video pertinente. Ogni tecnica ha anche due query di ricerca YouTube (inglese e italiano/Meraki Dojo).",
+    "canale_preferito": {
+      "nome": "Meraki Dojo",
+      "url": "https://www.youtube.com/@merakidojo"
+    },
+    "livelli": {
+      "1": "prima settimana",
+      "2": "primi mesi",
+      "3": "prima della cintura blu"
+    }
+  },
+  "moduli": [
+    {
+      "id": "etichetta-nomenclatura",
+      "ordine": 1,
+      "titolo": "Etichetta e nomenclatura",
+      "descrizione": "Come ci si comporta sul tatami, cosa significano le parole che senti a lezione, gi e no-gi. Il glossario completo è nella sezione Glossario.",
+      "video_modulo": [
+        {
+          "titolo": "LE BASI del BRAZILIAN JIU JITSU- parte 1",
+          "url": "https://www.youtube.com/watch?v=P2r970VEHEs",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "LE BASI del BRAZILIAN JIU JITSU -parte 2",
+          "url": "https://www.youtube.com/watch?v=2oj9K3cXZiw",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "etiquette",
+          "nome": "Etichetta sul tatami",
+          "nomi_alternativi": [
+            "Etiquette",
+            "Regras do tatame"
+          ],
+          "categoria": "etichetta",
+          "livello": 1,
+          "obiettivo": "Allenarti in modo rispettoso, pulito e sicuro, per te e per i compagni.",
+          "passaggi": [
+            "Arriva puntuale; se sei in ritardo aspetta a bordo tatami che il professore ti faccia cenno di entrare.",
+            "Saluta (inchino o 'oss') quando sali e scendi dal tatami e all'inizio/fine di ogni round con il compagno: stretta di mano o 'batti il pugno'.",
+            "Igiene: unghie di mani e piedi corte, gi lavato dopo OGNI allenamento, ciabatte fuori dal tatami, niente scarpe sul tappeto.",
+            "Togli anelli, orecchini, orologi, collane. Lega i capelli lunghi.",
+            "Durante la spiegazione stai in silenzio e guarda; durante il drill lavora con il compagno che ti è stato assegnato al ritmo indicato.",
+            "Nel rolla (sparring) adegua l'intensità al compagno: con chi è più leggero o nuovo vai piano. Rispetta sempre il tap, subito.",
+            "Se due coppie stanno per scontrarsi, fermati: ha la precedenza chi è in piedi o chi è più graduato; in pratica, chi se ne accorge si sposta."
+          ],
+          "dettagli_chiave": [
+            "L'igiene non è estetica: tigna, stafilococco ed herpes si trasmettono sul tatami. Se hai una lesione cutanea, non allenarti finché non è guarita.",
+            "'Oss' è un saluto/assenso informale: se non ti viene naturale, va benissimo anche solo un 'ok' e un sorriso.",
+            "Chiedere a un compagno più esperto 'mi fai rivedere quel dettaglio?' a fine lezione è il modo più rapido di imparare."
+          ],
+          "errori_comuni": [
+            "Rollare al 100% con chiunque, anche alla prima settimana.",
+            "Allenarsi con il gi sudato della volta prima o con unghie lunghe.",
+            "Fare domande lunghe mentre il professore spiega invece che a fine tecnica."
+          ],
+          "sicurezza": "Avvisa il professore di infortuni o problemi fisici prima della lezione: adatterà i drill.",
+          "collegamenti": [
+            "tap",
+            "injury-prevention",
+            "gi-nogi"
+          ],
+          "video": [
+            {
+              "titolo": "15 Unwritten Rules Every Jiu Jitsu Beginner Needs To Know",
+              "url": "https://www.youtube.com/watch?v=REFdmhRCsSQ",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Keenan Cornelius",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Gym Etiquette: The Unwritten Rules Nobody Tells White Belts",
+              "url": "https://www.youtube.com/watch?v=3e9B5bWiDWo",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Christopher Carpenter",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "BJJ etiquette for beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=BJJ+etiquette+for+beginners",
+          "youtube_query_it": "Meraki Dojo jiu jitsu brasiliano regole tatami principianti",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+jiu+jitsu+brasiliano+regole+tatami+principianti",
+          "illustrazione": "Due atleti in piedi uno di fronte all'altro sul tatami, si stringono la mano prima di iniziare il round."
+        },
+        {
+          "id": "gi-nogi",
+          "nome": "Gi e No-Gi",
+          "nomi_alternativi": [
+            "Kimono / Sem kimono",
+            "Gi / No-Gi",
+            "Kimono / senza kimono"
+          ],
+          "categoria": "nomenclatura",
+          "livello": 1,
+          "obiettivo": "Capire le due modalità di allenamento e cosa cambia nelle prese e nelle tecniche.",
+          "passaggi": [
+            "Gi (kimono): giacca, pantaloni e cintura. Puoi afferrare bavero (collo/gola), maniche, pantaloni e cintura dell'avversario.",
+            "No-Gi: rashguard e pantaloncini. Non si afferrano i vestiti: si controlla con prese su polsi, collo (collar tie), gomiti, underhook/overhook e body lock.",
+            "Nel gi il ritmo è più lento e le prese danno tantissimo controllo; nel no-gi si scivola di più e conta di più la posizione.",
+            "Molte tecniche di questo curriculum funzionano in entrambi (americana, kimura, armlock, triangolo, mata-leão); lo strangolamento col bavero esiste solo nel gi."
+          ],
+          "dettagli_chiave": [
+            "Allacciatura della cintura: due giri in vita, nodo piatto davanti, estremità di lunghezza uguale.",
+            "Nel gi le prese si fanno con le dita sul tessuto: mai infilare le dita dentro l'apertura di maniche o pantaloni (vietato in gara e pericoloso per le dita).",
+            "Per una cintura bianca il gi è ottimo per imparare il controllo e la pazienza."
+          ],
+          "errori_comuni": [
+            "Pensare che una tecnica del gi funzioni uguale nel no-gi (molte prese non esistono più).",
+            "Tenere le prese sul gi al 100% per tutto il round: le dita si infiammano."
+          ],
+          "sicurezza": "Nel gi attenzione alle dita incastrate nel tessuto: se il compagno strappa la presa, mollala.",
+          "collegamenti": [
+            "grips-basic",
+            "cross-collar-choke"
+          ],
+          "video": [
+            {
+              "titolo": "LE BASI del BRAZILIAN JIU JITSU- parte 1",
+              "url": "https://www.youtube.com/watch?v=P2r970VEHEs",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "BJJ gi vs no gi differences for beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=BJJ+gi+vs+no+gi+differences+for+beginners",
+          "youtube_query_it": "Meraki Dojo brazilian jiu jitsu gi no gi",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+brazilian+jiu+jitsu+gi+no+gi",
+          "illustrazione": "Due figure affiancate: a sinistra un atleta in kimono con cintura bianca, a destra un atleta in rashguard e pantaloncini."
+        }
+      ]
+    },
+    {
+      "id": "sicurezza",
+      "ordine": 2,
+      "titolo": "Sicurezza",
+      "descrizione": "Battere (tap) e i principi per allenarsi anni senza farsi male. Da leggere PRIMA di tutto il resto.",
+      "tecniche": [
+        {
+          "id": "tap",
+          "nome": "Battere (tap)",
+          "nomi_alternativi": [
+            "Bater",
+            "Tap out",
+            "Desistere"
+          ],
+          "categoria": "sicurezza",
+          "livello": 1,
+          "obiettivo": "Segnalare chiaramente la resa prima che una leva o uno strangolamento faccia danni.",
+          "passaggi": [
+            "Batti con la mano libera, in modo netto e ripetuto, sul corpo del compagno (meglio) o sul tatami: almeno 2-3 colpi.",
+            "Se hai entrambe le mani bloccate, batti con il piede sul tatami o di' ad alta voce 'tap' / 'stop' / 'basta'.",
+            "Batti PRESTO: appena senti pressione sull'articolazione o lo strangolamento è ben chiuso, non quando senti dolore forte.",
+            "Chi applica la tecnica: al primo tap (anche verbale o col piede) molla SUBITO, ma senza strappi.",
+            "Dopo il tap ci si ferma, ci si rimette in posizione e si riparte."
+          ],
+          "dettagli_chiave": [
+            "Il tap è parte dell'allenamento, non una sconfitta: chi batte spesso impara più in fretta.",
+            "Leve alla spalla (kimura, americana) e alle gambe fanno male TARDI: il danno arriva prima del dolore, batti appena senti che la posizione è chiusa.",
+            "Negli strangolamenti chiusi bene hai pochi secondi: non aspettare di 'vedere nero'.",
+            "Applica le sottomissioni lentamente e in modo progressivo, per dare al compagno il tempo di battere."
+          ],
+          "errori_comuni": [
+            "Battere sul tatami lontano, dove il compagno non vede né sente.",
+            "Aspettare per orgoglio: è così che si rompono gomiti e spalle.",
+            "Chi attacca: 'strappare' la leva di colpo."
+          ],
+          "sicurezza": "Regola d'oro: nel dubbio batti. E nel dubbio, se sei tu ad attaccare, molla.",
+          "collegamenti": [
+            "etiquette",
+            "injury-prevention",
+            "americana",
+            "kimura",
+            "armbar-guard",
+            "rear-naked-choke"
+          ],
+          "video": [
+            {
+              "titolo": "The Most Basic BJJ Move Ever - The Right Ways to TAP (and Some Wrong Ones Too) (BJJ/Jiu-Jitsu/Judo)",
+              "url": "https://www.youtube.com/watch?v=ZCxZW7aJNOk",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Brian Glick",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "how to tap BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=how+to+tap+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo come battere jiu jitsu tap principianti",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+come+battere+jiu+jitsu+tap+principianti",
+          "illustrazione": "Atleta sotto in una leva al braccio che batte con la mano libera sulla gamba del compagno sopra."
+        },
+        {
+          "id": "injury-prevention",
+          "nome": "Principi per evitare infortuni",
+          "nomi_alternativi": [
+            "Prevenção de lesões",
+            "Injury prevention"
+          ],
+          "categoria": "sicurezza",
+          "livello": 1,
+          "obiettivo": "Allenarti con continuità per anni: chi non si fa male impara più di chi è più forte.",
+          "passaggi": [
+            "Riscaldamento serio (5-10 min) prima dei drill: articolazioni, collo, anche, solo drill (shrimp, ponte, rotolamenti).",
+            "Primi mesi: rolla al 50-60% di intensità, con l'obiettivo di applicare la tecnica, non di vincere.",
+            "Non usare mai la forza esplosiva su un'articolazione o sul collo del compagno; niente 'slam' (sollevare e sbattere a terra chi ti ha in guardia).",
+            "Se finisci con la testa sul tatami e il peso sopra (es. rotolando male), non 'fare il ponte di collo': gira sulla spalla.",
+            "Proteggi le dita: molla le prese se il compagno le strappa, usa il nastro se serve.",
+            "Ascolta il dolore articolare: dolore acuto = ti fermi. Un giorno di riposo vale più di un mese di infortunio."
+          ],
+          "dettagli_chiave": [
+            "La gran parte degli infortuni dei principianti arriva da forza eccessiva, cadute fatte male e tap tardivi.",
+            "Non lasciare mai il braccio dritto puntato a terra quando cadi o vieni proiettato: si fa l'ukemi.",
+            "Le leve alle gambe (heel hook, leve al ginocchio) non fanno parte di questo curriculum: non provarle in sparring finché il professore non te le insegna.",
+            "Dormi, bevi, fai mobilità: il corpo si adatta tra una lezione e l'altra."
+          ],
+          "errori_comuni": [
+            "Allenarsi infortunati 'tanto è poco'.",
+            "Girare la testa o il collo per resistere a un controllo invece di cambiare posizione.",
+            "Saltare in guardia (flying guard) sul compagno: rischio altissimo per le sue ginocchia."
+          ],
+          "sicurezza": "Collo e ginocchia sono le zone da proteggere di più. In caso di trauma o dolore persistente consulta un medico.",
+          "collegamenti": [
+            "tap",
+            "ukemi-back",
+            "ukemi-side",
+            "forward-roll",
+            "bridge"
+          ],
+          "video": [
+            {
+              "titolo": "Lezione completa di STRETCHING e MOBILITY",
+              "url": "https://www.youtube.com/watch?v=42KvyyY9CSs",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Why Jiu-Jitsu Beginners Get Injured So Often (And How to Prevent It)",
+              "url": "https://www.youtube.com/watch?v=R_2EuVMnyFw",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Kevin Johnson",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "BJJ injury prevention beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=BJJ+injury+prevention+beginners",
+          "youtube_query_it": "Meraki Dojo stretching mobility jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+stretching+mobility+jiu+jitsu",
+          "illustrazione": "Due atleti che rollano lentamente, uno dei due con il pollice alzato a indicare 'piano'."
+        }
+      ]
+    },
+    {
+      "id": "movimenti-fondamentali",
+      "ordine": 3,
+      "titolo": "Movimenti fondamentali (solo drill)",
+      "descrizione": "I movimenti che usi in OGNI tecnica: si allenano da soli, anche a casa su un tappeto. 10 minuti al giorno cambiano tutto.",
+      "video_modulo": [
+        {
+          "titolo": "BJJ for BEGINNERS - Jiu Jitsu per principianti",
+          "url": "https://www.youtube.com/watch?v=qV1sCWObBzI",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "BJJ basic drills for beginners",
+          "url": "https://www.youtube.com/watch?v=2fSCDPVWpsc",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "Bjj drills - le basi del brazilian jiu jitsu",
+          "url": "https://www.youtube.com/watch?v=pB0VbjsrsoY",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "shrimp",
+          "nome": "Passo dell'anca (gamberetto)",
+          "nomi_alternativi": [
+            "Fuga de quadril",
+            "Shrimp",
+            "Hip escape"
+          ],
+          "categoria": "movimento",
+          "livello": 1,
+          "obiettivo": "Creare spazio spostando le anche lontano dall'avversario: è la base di quasi tutte le fughe e del recupero della guardia.",
+          "passaggi": [
+            "Sdraiato sulla schiena, ginocchia piegate, piedi a terra vicino al sedere.",
+            "Spingi con un piede (es. il destro) e ruota sul fianco opposto, sulla spalla (sinistra).",
+            "Spingi le anche indietro, lontano dai piedi: il corpo forma una 'C'.",
+            "Le mani spingono in avanti come se allontanassero il fianco di un avversario (telaio).",
+            "Torna sulla schiena, rimetti i piedi a terra e ripeti dall'altro lato, avanzando lungo il tatami."
+          ],
+          "dettagli_chiave": [
+            "Sei sul FIANCO, non sulla schiena: la spalla a terra è il perno.",
+            "Le anche vanno indietro, non verso l'alto: pensa 'sedermi lontano'.",
+            "Il ginocchio in alto resta vicino al petto: è quello che poi infili come scudo."
+          ],
+          "errori_comuni": [
+            "Restare piatti sulla schiena e strisciare con le spalle.",
+            "Spingere solo con le braccia senza muovere le anche.",
+            "Alzare la testa e piegare il collo in avanti per tutto il drill."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "bridge",
+            "elbow-knee-escape",
+            "side-control-escape",
+            "technical-standup"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ basic drills for beginners",
+              "url": "https://www.youtube.com/watch?v=2fSCDPVWpsc",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "nota": "drill di base, include movimenti a terra",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Beginners Tutorial - How to Hip Escape / Shrimp",
+              "url": "https://www.youtube.com/watch?v=3hROB_XHTRo",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Chess Club Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "How to Shrimp (Hip Escape) | Brazilian Jiu Jitsu Warmups 101",
+              "url": "https://www.youtube.com/watch?v=c-uspbddRs0",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Tracy Goes Hard",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "BJJ shrimp hip escape drill beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=BJJ+shrimp+hip+escape+drill+beginners",
+          "youtube_query_it": "Meraki Dojo fuga de quadril gamberetto drill",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+fuga+de+quadril+gamberetto+drill",
+          "illustrazione": "Atleta da solo sdraiato sul fianco sinistro, corpo a forma di C, mani tese in avanti e anche spinte indietro."
+        },
+        {
+          "id": "bridge",
+          "nome": "Ponte (upa)",
+          "nomi_alternativi": [
+            "Upa",
+            "Ponte",
+            "Bridge"
+          ],
+          "categoria": "movimento",
+          "livello": 1,
+          "obiettivo": "Sollevare con forza le anche per sbilanciare chi ti sta sopra e creare spazio.",
+          "passaggi": [
+            "Sdraiato sulla schiena, piedi piatti a terra vicinissimi al sedere, larghi quanto le anche.",
+            "Spingi con i piedi (talloni) e solleva le anche il più in alto possibile.",
+            "Ruota sopra una spalla (guardando oltre la spalla), non sulla testa né sul collo.",
+            "Scendi controllato e ripeti alternando i lati."
+          ],
+          "dettagli_chiave": [
+            "La forza viene dalle gambe e dai glutei, non dalla schiena.",
+            "Il ponte è diagonale, verso una spalla: è la direzione in cui farai cadere chi ti sta sopra.",
+            "Piedi vicini al sedere = ponte potente; piedi lontani = ponte debole."
+          ],
+          "errori_comuni": [
+            "Ponte con i piedi troppo lontani.",
+            "Spingere con il collo/testa ('ponte da lotta'): pericoloso.",
+            "Ponte dritto verso il soffitto quando serve diagonale."
+          ],
+          "sicurezza": "Mai caricare il peso sulla testa o sul collo.",
+          "collegamenti": [
+            "upa-escape",
+            "shrimp",
+            "side-control-escape"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ drill #5: The bridge ",
+              "url": "https://www.youtube.com/watch?v=YlYEIKJcWV8",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Mastermind Martial Arts",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Upa (BJJ Bridge for Grappling Reversal from Low Bottom Mount)",
+              "url": "https://www.youtube.com/watch?v=Kyy59CgzOLE",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Kovar's Satori Academy of Martial Arts - Waterman",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "BJJ bridge upa solo drill",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=BJJ+bridge+upa+solo+drill",
+          "youtube_query_it": "Meraki Dojo ponte upa drill jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+ponte+upa+drill+jiu+jitsu",
+          "illustrazione": "Atleta da solo sulla schiena con le anche sollevate, peso sui piedi e sulla spalla destra, sguardo oltre la spalla."
+        },
+        {
+          "id": "technical-standup",
+          "nome": "Alzata tecnica",
+          "nomi_alternativi": [
+            "Levantada técnica",
+            "Technical stand-up",
+            "Stand up in base"
+          ],
+          "categoria": "movimento",
+          "livello": 1,
+          "obiettivo": "Rialzarti da seduto restando protetto e in equilibrio, senza dare la schiena e senza appoggiarti in avanti.",
+          "passaggi": [
+            "Seduto: mano destra appoggiata a terra dietro di te, piede sinistro piantato a terra, gamba destra piegata appoggiata sul tatami.",
+            "La mano sinistra è davanti al viso / tesa in avanti a proteggere la distanza.",
+            "Spingi con mano destra e piede sinistro e solleva le anche dal tatami.",
+            "Fai passare la gamba destra indietro, sotto il corpo, nello spazio tra mano e piede.",
+            "Appoggia il piede destro dietro: sei in piedi in guardia, con il piede sinistro avanti; allontanati."
+          ],
+          "dettagli_chiave": [
+            "Tre appoggi (mano, piede, piede) = sempre in equilibrio.",
+            "La gamba passa INDIETRO, non in avanti: così ti allontani dall'avversario.",
+            "Sguardo sempre verso l'avversario."
+          ],
+          "errori_comuni": [
+            "Alzarsi in avanti appoggiando le mani davanti (esponi la testa).",
+            "Portare la gamba avanti invece che indietro.",
+            "Dimenticare la mano di protezione davanti."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "stance",
+            "shrimp",
+            "closed-guard-open-standing"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ Technical Stand Up | How to Stand Up in Base (Self-Defense Basics)",
+              "url": "https://www.youtube.com/watch?v=7gLzP6yismc",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Conquest Brazilian Jiu Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Technical Stand up in BJJ - Base, Posture and Structure | Guard Retention",
+              "url": "https://www.youtube.com/watch?v=JzEaiLDwIwc",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Jiu Jitsu X Factor",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "BJJ technical stand up tutorial",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=BJJ+technical+stand+up+tutorial",
+          "youtube_query_it": "Meraki Dojo alzata tecnica jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+alzata+tecnica+jiu+jitsu",
+          "illustrazione": "Atleta con anche sollevate da terra, appoggiato su mano destra dietro e piede sinistro, gamba destra che passa sotto, mano sinistra protesa in avanti."
+        },
+        {
+          "id": "ukemi-back",
+          "nome": "Caduta all'indietro",
+          "nomi_alternativi": [
+            "Ushiro ukemi",
+            "Back breakfall",
+            "Rolamento para trás (queda)"
+          ],
+          "categoria": "movimento",
+          "livello": 1,
+          "obiettivo": "Cadere all'indietro senza battere la testa e assorbire l'impatto quando vieni proiettato.",
+          "passaggi": [
+            "Parti accovacciato, braccia tese avanti, mento al petto (guardati la cintura).",
+            "Siediti vicino ai talloni e rotola indietro con la schiena arrotondata come una palla.",
+            "Mentre la parte alta della schiena tocca terra, batti con entrambe le braccia sul tatami a circa 45° dal corpo, palmi in giù.",
+            "Le gambe salgono leggermente; la testa non tocca mai il tatami.",
+            "Progressione: da seduto, poi accovacciato, poi in piedi."
+          ],
+          "dettagli_chiave": [
+            "Il mento al petto è la cosa più importante: protegge testa e collo.",
+            "Le braccia battono a 45°, non dritte sopra la testa e non attaccate ai fianchi.",
+            "Schiena rotonda: si rotola, non si cade 'di piatto' sulla colonna."
+          ],
+          "errori_comuni": [
+            "Tenere la testa indietro e battere la nuca.",
+            "Mettere le mani dietro per frenare la caduta (polsi e gomiti a rischio).",
+            "Battere con i gomiti piegati."
+          ],
+          "sicurezza": "Impara a cadere prima di fare proiezioni: è la prima protezione per testa, collo e polsi.",
+          "collegamenti": [
+            "ukemi-side",
+            "forward-roll",
+            "osoto-gari",
+            "double-leg"
+          ],
+          "video": [
+            {
+              "titolo": "Judo Breakfalls - Ushiro Ukemi - Back Breakfall",
+              "url": "https://www.youtube.com/watch?v=Fr3AOnlYNV4",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Judo4MMA",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Break Falls for Judo Jiu Jitsu Sambo BJJ",
+              "url": "https://www.youtube.com/watch?v=ElX7lr3eRF8",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Tina Takahashi Martial Art and Fitness",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "ushiro ukemi back breakfall for BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=ushiro+ukemi+back+breakfall+for+BJJ",
+          "youtube_query_it": "Meraki Dojo cadute ukemi jiu jitsu judo per bjj",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+cadute+ukemi+jiu+jitsu+judo+per+bjj",
+          "illustrazione": "Atleta disteso sulla schiena arrotondata, mento al petto, braccia aperte a 45° che battono sul tatami, gambe leggermente sollevate."
+        },
+        {
+          "id": "ukemi-side",
+          "nome": "Caduta laterale",
+          "nomi_alternativi": [
+            "Yoko ukemi",
+            "Side breakfall",
+            "Queda lateral"
+          ],
+          "categoria": "movimento",
+          "livello": 1,
+          "obiettivo": "Cadere su un fianco in sicurezza, che è come cadi nella maggior parte delle proiezioni.",
+          "passaggi": [
+            "Da accovacciato, fai scivolare una gamba (es. destra) in avanti davanti all'altra, attraverso il corpo.",
+            "Cadi sul fianco destro, mento al petto e testa sollevata.",
+            "Batti con il braccio destro teso sul tatami a circa 45° dal corpo, palmo in giù, nel momento in cui il fianco tocca terra.",
+            "Gambe leggermente divaricate, non incrociate (le ginocchia non devono sbattere una sull'altra).",
+            "Ripeti dall'altro lato; poi da in piedi."
+          ],
+          "dettagli_chiave": [
+            "Si atterra sul lato del corpo (fianco e dorsale), non sulla spalla o sul gomito.",
+            "Il braccio che batte e il fianco toccano terra insieme.",
+            "Testa sollevata guardando la cintura."
+          ],
+          "errori_comuni": [
+            "Mettere la mano a terra per frenare: classico modo di rompersi polso o clavicola.",
+            "Incrociare le gambe all'atterraggio.",
+            "Lasciar cadere la testa all'indietro."
+          ],
+          "sicurezza": "Mai braccio teso a puntello quando vieni proiettato.",
+          "collegamenti": [
+            "ukemi-back",
+            "forward-roll",
+            "osoto-gari"
+          ],
+          "video": [
+            {
+              "titolo": "Break Falls for Judo Jiu Jitsu Sambo BJJ",
+              "url": "https://www.youtube.com/watch?v=ElX7lr3eRF8",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Tina Takahashi Martial Art and Fitness",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "yoko ukemi side breakfall tutorial",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=yoko+ukemi+side+breakfall+tutorial",
+          "youtube_query_it": "Meraki Dojo caduta laterale judo per bjj",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+caduta+laterale+judo+per+bjj",
+          "illustrazione": "Atleta sdraiato sul fianco destro, braccio destro teso che batte il tatami a 45°, testa sollevata, gambe leggermente divaricate."
+        },
+        {
+          "id": "forward-roll",
+          "nome": "Capriola sulla spalla (caduta in avanti)",
+          "nomi_alternativi": [
+            "Mae mawari ukemi",
+            "Forward shoulder roll",
+            "Rolamento"
+          ],
+          "categoria": "movimento",
+          "livello": 1,
+          "obiettivo": "Rotolare in avanti sulla spalla (non sulla testa) per uscire da una proiezione o da una spinta in avanti.",
+          "passaggi": [
+            "In piedi, piede destro avanti; appoggia la mano sinistra a terra e il braccio destro forma un arco (ruota tesa) davanti a te.",
+            "Gira la testa verso sinistra, mento verso il petto, lontano dal braccio destro.",
+            "Rotola in diagonale: mignolo, avambraccio, spalla destra, schiena, fino all'anca sinistra.",
+            "Finisci rialzandoti o battendo con il braccio sinistro (caduta laterale).",
+            "Inizia da in ginocchio, poi in piedi."
+          ],
+          "dettagli_chiave": [
+            "La testa non tocca MAI terra: il rotolamento è sulla diagonale spalla-anca opposta.",
+            "Il braccio davanti è morbido ma rotondo, come una ruota, non piegato di colpo.",
+            "Lento e morbido: è un rotolamento, non un tuffo."
+          ],
+          "errori_comuni": [
+            "Rotolare dritto sulla testa e sulla colonna (capriola da ginnastica).",
+            "Chiudere il braccio e atterrare sulla punta della spalla.",
+            "Farlo troppo veloce prima di aver capito la traiettoria."
+          ],
+          "sicurezza": "Se hai problemi cervicali, fallo solo da in ginocchio e con supervisione.",
+          "collegamenti": [
+            "ukemi-side",
+            "ukemi-back"
+          ],
+          "video": [
+            {
+              "titolo": "Forward Shoulder Break Fall - BJJ Tutorial",
+              "url": "https://www.youtube.com/watch?v=JN35g2unpUs",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Vivek Nakarmi - Pentagon MMA",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Mae Mawari Ukemi || Forward Rolling Breakfall",
+              "url": "https://www.youtube.com/watch?v=4d0hLQmoGwk",
+              "lingua": "en",
+              "verificato": true,
+              "nota": "incorporamento disabilitato dal proprietario: aprire su YouTube",
+              "verifica": "esistente (oEmbed 403 = embed disabilitato)"
+            }
+          ],
+          "youtube_query": "forward shoulder roll breakfall BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=forward+shoulder+roll+breakfall+BJJ",
+          "youtube_query_it": "Meraki Dojo capriola spalla rotolamento jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+capriola+spalla+rotolamento+jiu+jitsu",
+          "illustrazione": "Atleta a metà rotolamento, appoggiato su avambraccio e spalla destra, testa girata a sinistra, gambe in alto in diagonale."
+        },
+        {
+          "id": "sprawl",
+          "nome": "Sprawl (difesa dalla presa alle gambe)",
+          "nomi_alternativi": [
+            "Sprawl",
+            "Esparramar"
+          ],
+          "categoria": "movimento",
+          "livello": 2,
+          "obiettivo": "Difenderti da un double leg buttando indietro le gambe e schiacciando il peso sull'avversario.",
+          "passaggi": [
+            "Dalla posizione in piedi, appena l'avversario si abbassa verso le tue gambe, lancia indietro entrambe le gambe.",
+            "Le anche cadono basse e pesanti sulle sue spalle/testa; gambe larghe, sulle punte dei piedi.",
+            "Le mani bloccano spalle o testa (underhook o presa dietro la nuca).",
+            "Gira poi di lato per andare alle sue spalle o al cento chili."
+          ],
+          "dettagli_chiave": [
+            "Anche verso il tatami, petto pesante sopra di lui.",
+            "Gambe indietro e larghe, mai vicino alle sue braccia.",
+            "Fallo come solo drill: abbassa, sprawl, rialza."
+          ],
+          "errori_comuni": [
+            "Fare sprawl in ritardo, quando ha già le mani dietro le ginocchia.",
+            "Stare con le anche alte (ti solleva comunque).",
+            "Cadere con le ginocchia a terra."
+          ],
+          "sicurezza": "Atterra sulle punte dei piedi e sulle mani, non sulle ginocchia.",
+          "collegamenti": [
+            "double-leg",
+            "stance"
+          ],
+          "video": [],
+          "youtube_query": "sprawl drill BJJ beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=sprawl+drill+BJJ+beginners",
+          "youtube_query_it": "Meraki Dojo sprawl difesa double leg",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+sprawl+difesa+double+leg",
+          "illustrazione": "Atleta A chino verso le gambe di B; B con gambe tese indietro e anche basse sopra le spalle di A."
+        }
+      ]
+    },
+    {
+      "id": "postura-in-piedi",
+      "ordine": 4,
+      "titolo": "Postura e base in piedi",
+      "descrizione": "Come stare in piedi, come afferrare il gi e come sbilanciare il compagno prima di qualsiasi proiezione.",
+      "tecniche": [
+        {
+          "id": "stance",
+          "nome": "Posizione di guardia in piedi",
+          "nomi_alternativi": [
+            "Base",
+            "Postura",
+            "Stance"
+          ],
+          "categoria": "posizione in piedi",
+          "livello": 1,
+          "obiettivo": "Stare in piedi in equilibrio, pronto ad attaccare e difficile da proiettare.",
+          "passaggi": [
+            "Piedi poco più larghi delle spalle, uno leggermente avanti all'altro (sfalsati).",
+            "Ginocchia piegate, peso sulla parte anteriore dei piedi, distribuito su entrambe le gambe.",
+            "Schiena dritta, testa alta sopra le anche, mento leggermente abbassato.",
+            "Gomiti vicini al corpo, mani davanti a te pronte a prendere o a respingere.",
+            "Ti muovi a piccoli passi senza mai incrociare i piedi né unirli."
+          ],
+          "dettagli_chiave": [
+            "Nel gi la postura è più eretta (stile judo); nel no-gi più bassa (stile lotta).",
+            "Testa dietro le ginocchia/piedi: se la testa va oltre i piedi, sei facile da tirare giù.",
+            "Gomiti chiusi = l'avversario non ha accesso facile al tuo corpo."
+          ],
+          "errori_comuni": [
+            "Gambe tese e piedi paralleli (sei facile da spingere indietro).",
+            "Piegarsi in avanti con la schiena per stare 'bassi' invece di piegare le ginocchia.",
+            "Incrociare i piedi muovendosi lateralmente."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "grips-basic",
+            "kuzushi",
+            "sprawl",
+            "technical-standup"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ per principianti: Tecniche Base per Cinture Bianche / Proiezione, Controllo e Strangolamento",
+              "url": "https://www.youtube.com/watch?v=rilRPwGkxUg",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "nota": "parte in piedi",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Stance and Posture for Beginners | Jiu Jitsu Fundamentals",
+              "url": "https://www.youtube.com/watch?v=navVO2rtovY",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Coach Nic G Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Standing Stance (Gi & No Gi)",
+              "url": "https://www.youtube.com/watch?v=EAoGXhjdQrk",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Relson Gracie Jiu-Jitsu Team HK",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "BJJ stance and posture for beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=BJJ+stance+and+posture+for+beginners",
+          "youtube_query_it": "Meraki Dojo postura in piedi jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+postura+in+piedi+jiu+jitsu",
+          "illustrazione": "Atleta in piedi visto di lato: piedi sfalsati, ginocchia piegate, schiena dritta, mani davanti al petto, gomiti stretti."
+        },
+        {
+          "id": "grips-basic",
+          "nome": "Prese base sul gi",
+          "nomi_alternativi": [
+            "Pegadas",
+            "Grips",
+            "Kumikata"
+          ],
+          "categoria": "posizione in piedi",
+          "livello": 1,
+          "obiettivo": "Controllare il compagno con prese solide al bavero e alla manica: la presa 'standard' collo-manica.",
+          "passaggi": [
+            "Presa al bavero (gola): quattro dita dentro, pollice fuori, all'altezza del petto/clavicola dell'avversario.",
+            "Presa alla manica: afferra il tessuto vicino al polso o al gomito, chiudendo il pugno (presa a 'pistola' o a 'pizzico').",
+            "Presa standard: una mano al bavero opposto o dello stesso lato, l'altra alla manica dell'altro braccio.",
+            "Il gomito della mano sul bavero resta basso e puntato verso il suo petto: è un telaio che controlla la distanza.",
+            "Rompi le sue prese prima di mettere le tue: tira/strappa contro il pollice, aiutandoti con le due mani."
+          ],
+          "dettagli_chiave": [
+            "Una presa sulla manica impedisce all'avversario di usare quel braccio per appoggiarsi: è la base di molti sweep.",
+            "Chi ha le prese migliori decide dove si va: non lasciare che l'avversario ti prenda comodamente.",
+            "Non stringere al massimo tutto il tempo: le dita si stancano in fretta."
+          ],
+          "errori_comuni": [
+            "Infilare le dita dentro la manica o il pantalone (vietato e pericoloso).",
+            "Prendere a caso il gi senza uno scopo.",
+            "Tenere il braccio teso e rigido sul bavero: ti tirano facilmente."
+          ],
+          "sicurezza": "Se il compagno strappa la presa, molla: le dita si lussano facilmente.",
+          "collegamenti": [
+            "stance",
+            "kuzushi",
+            "osoto-gari",
+            "pull-guard",
+            "scissor-sweep",
+            "cross-collar-choke"
+          ],
+          "video": [
+            {
+              "titolo": "Basic BJJ Grips Tutorial",
+              "url": "https://www.youtube.com/watch?v=BbA52oDDO-s",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Valhalla Academy",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "STOP GRABBING RANDOMLY- JIU JITSU FOR BEGINNERS",
+              "url": "https://www.youtube.com/watch?v=JBGqBNTroAM",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Will Brooks Official",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "basic BJJ gi grips tutorial",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=basic+BJJ+gi+grips+tutorial",
+          "youtube_query_it": "Meraki Dojo prese kimono jiu jitsu pegada",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+prese+kimono+jiu+jitsu+pegada",
+          "illustrazione": "Due atleti in piedi di fronte: A con la mano destra sul bavero sinistro di B e la mano sinistra sulla manica destra di B all'altezza del gomito."
+        },
+        {
+          "id": "kuzushi",
+          "nome": "Sbilanciamento (kuzushi)",
+          "nomi_alternativi": [
+            "Kuzushi",
+            "Desequilíbrio",
+            "Off-balancing"
+          ],
+          "categoria": "posizione in piedi",
+          "livello": 2,
+          "obiettivo": "Rompere l'equilibrio del compagno prima di proiettarlo: senza sbilanciamento nessuna proiezione funziona.",
+          "passaggi": [
+            "Prendi la presa standard bavero-manica.",
+            "Spingi-tira: se lui spinge, tira; se tira, spingi (usa la sua forza).",
+            "Porta il suo peso su un piede solo (avanti, indietro o in diagonale): un piede carico non può muoversi, è il piede da attaccare.",
+            "Muovilo: uno o due passi in una direzione e poi cambia direzione di colpo.",
+            "Usa le gambe e le anche, non solo le braccia: tira facendo un passo indietro."
+          ],
+          "dettagli_chiave": [
+            "Esistono 8 direzioni di sbilanciamento: avanti, indietro, lati e diagonali.",
+            "La migliore proiezione è quella nella direzione in cui l'avversario è già sbilanciato.",
+            "Il kuzushi funziona anche da terra (guardia): gli sweep sono sbilanciamenti."
+          ],
+          "errori_comuni": [
+            "Tirare solo con le braccia restando fermo.",
+            "Cercare la proiezione con l'avversario perfettamente in equilibrio.",
+            "Annunciare il movimento irrigidendosi prima."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "grips-basic",
+            "osoto-gari",
+            "double-leg",
+            "hip-bump-sweep"
+          ],
+          "video": [
+            {
+              "titolo": "Come TOGLIERE POSTURA e proiettare l'avversario - Brazilian jiu jitsu",
+              "url": "https://www.youtube.com/watch?v=DKpFQXaynso",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Kuzushi The Principle Of Off Balancing - BJJ Basics by Fernando Yamasaki",
+              "url": "https://www.youtube.com/watch?v=83_Qpg4CL2g",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "BJJ Fanatics",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "kuzushi off balancing BJJ basics",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=kuzushi+off+balancing+BJJ+basics",
+          "youtube_query_it": "Meraki Dojo togliere postura sbilanciare proiettare",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+togliere+postura+sbilanciare+proiettare",
+          "illustrazione": "Due atleti in piedi: A tira la manica di B verso il basso e in diagonale, B è sbilanciato con il peso sul piede destro avanti."
+        }
+      ]
+    },
+    {
+      "id": "proiezioni",
+      "ordine": 5,
+      "titolo": "Proiezioni base",
+      "descrizione": "Come portare il combattimento a terra. Per una cintura bianca bastano una proiezione 'di lotta', una 'di judo' e la guardia tirata come alternativa sicura.",
+      "video_modulo": [
+        {
+          "titolo": "Nage Waza - tecniche di proiezione nel Brazilian Jiu Jitsu",
+          "url": "https://www.youtube.com/watch?v=oOnqTlWDVvg",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "JUDO per BJJ - episodio 1 ft Francesco Cogliati",
+          "url": "https://www.youtube.com/watch?v=jrLDQof5p5U",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "double-leg",
+          "nome": "Presa alle due gambe",
+          "nomi_alternativi": [
+            "Double leg",
+            "Baiana",
+            "Queda de duas pernas"
+          ],
+          "categoria": "proiezione",
+          "livello": 2,
+          "obiettivo": "Portare a terra l'avversario afferrando entrambe le gambe e spingendo, finendo sopra.",
+          "passaggi": [
+            "Da una distanza ravvicinata, abbassa il livello piegando le ginocchia (non la schiena), schiena dritta.",
+            "Passo di penetrazione: il piede avanti entra in profondità tra i suoi piedi, il ginocchio scende vicino al tatami.",
+            "La testa va di lato, contro il suo fianco/costole, MAI al centro del petto.",
+            "Le braccia avvolgono le sue gambe dietro le ginocchia o le cosce, mani dietro.",
+            "Porta avanti il piede dietro, spingi con la testa e le spalle e 'gira l'angolo' (ruota) per farlo cadere di lato.",
+            "Atterra già oltre le sue gambe, in cento chili o in mezzo, e stabilizza."
+          ],
+          "dettagli_chiave": [
+            "Il cambio di livello si fa con le gambe: se ti chini di schiena, perdi forza e esponi il collo.",
+            "Testa fuori, sul lato: con la testa al centro ti prende la ghigliottina.",
+            "Prima si spinge, poi si gira l'angolo: non si solleva."
+          ],
+          "errori_comuni": [
+            "Tirare il double leg da troppo lontano (arriva lo sprawl).",
+            "Guardare il tatami (la testa cade e la schiena si piega).",
+            "Sollevare e far cadere il compagno di peso (slam)."
+          ],
+          "sicurezza": "In palestra NON si solleva e si sbatte il compagno. Chi subisce fa la caduta (ukemi). Attenzione alle ginocchia sul tatami: entra con il ginocchio ma non sbatterlo.",
+          "collegamenti": [
+            "sprawl",
+            "stance",
+            "ukemi-back",
+            "side-control"
+          ],
+          "video": [
+            {
+              "titolo": "Bouble leg training - Baiana Bjj #bjj #artimarziali",
+              "url": "https://www.youtube.com/watch?v=VMRD1E3_P3o",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Gracie Jiu Jitsu Basics: how to do a double leg takedown for BJJ",
+              "url": "https://www.youtube.com/watch?v=jpMC5KHJkdU",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "BJJ and Friends",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Double Leg Takedown Basics (Wrestling Fundamentals for MMA & BJJ)",
+              "url": "https://www.youtube.com/watch?v=eKIHtN-p8Ng",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Kings MMA Austin",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "double leg takedown BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=double+leg+takedown+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo baiana double leg jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+baiana+double+leg+jiu+jitsu",
+          "illustrazione": "A con ginocchio avanti quasi a terra tra i piedi di B, testa sul fianco di B, braccia che avvolgono le gambe di B dietro le ginocchia."
+        },
+        {
+          "id": "osoto-gari",
+          "nome": "Grande falciata esterna",
+          "nomi_alternativi": [
+            "Osoto gari",
+            "Major outer reap",
+            "O-soto-gari"
+          ],
+          "categoria": "proiezione",
+          "livello": 2,
+          "obiettivo": "Proiettare all'indietro l'avversario falciandogli la gamba su cui ha il peso.",
+          "passaggi": [
+            "(Lato destro) Mano destra sul bavero sinistro dell'avversario, mano sinistra sulla sua manica destra all'altezza del gomito.",
+            "Sbilancialo all'indietro sul suo tallone destro: tira la manica verso il basso e spingi il bavero verso l'alto e indietro.",
+            "Fai un passo con il piede sinistro accanto e all'esterno del suo piede destro.",
+            "Petto contro petto: la gamba destra passa oltre la sua gamba destra.",
+            "Falcia indietro la sua gamba destra (dietro la coscia, la tua coscia contro la sua) mentre il busto va avanti e in basso.",
+            "Accompagna la caduta tenendo la presa sulla manica, così il compagno può battere."
+          ],
+          "dettagli_chiave": [
+            "Il kuzushi viene prima: il suo peso deve essere sul tallone della gamba che falci.",
+            "Il tuo petto resta incollato al suo; testa avanti.",
+            "La gamba che falcia è tesa e va indietro con forza, la punta del piede è distesa verso il basso."
+          ],
+          "errori_comuni": [
+            "Falciare senza aver sbilanciato: l'avversario resta in piedi o ti contrattacca con lo stesso osoto.",
+            "Stare lontani con il busto inclinato all'indietro.",
+            "Lasciare la presa durante la caduta."
+          ],
+          "sicurezza": "Chi cade deve aver imparato la caduta all'indietro: mento al petto. Chi proietta tiene la manica fino alla fine per controllare la caduta.",
+          "collegamenti": [
+            "kuzushi",
+            "grips-basic",
+            "ukemi-back",
+            "ukemi-side",
+            "side-control",
+            "mount"
+          ],
+          "video": [
+            {
+              "titolo": "Basic Osoto Gari for BJJ",
+              "url": "https://www.youtube.com/watch?v=oKyYZAei0nE",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "StratfordBJJ",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Osoto Gari Basics by Shintaro Higashi",
+              "url": "https://www.youtube.com/watch?v=G499sHSEk3o",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "BJJ Fanatics",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "osoto gari for BJJ basic",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=osoto+gari+for+BJJ+basic",
+          "youtube_query_it": "Meraki Dojo osoto gari judo per bjj",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+osoto+gari+judo+per+bjj",
+          "illustrazione": "A e B in piedi petto a petto: A tiene bavero e manica, la gamba destra di A falcia indietro la gamba destra di B, B inclinato all'indietro."
+        },
+        {
+          "id": "pull-guard",
+          "nome": "Tirare la guardia",
+          "nomi_alternativi": [
+            "Puxar para a guarda",
+            "Pull guard",
+            "Guard pull"
+          ],
+          "categoria": "proiezione",
+          "livello": 1,
+          "obiettivo": "Portare il combattimento a terra in modo sicuro mettendoti in guardia chiusa, senza rischiare una proiezione.",
+          "passaggi": [
+            "Prendi prima le prese: bavero e manica (gi) oppure collo e polso (no-gi).",
+            "Appoggia un piede sull'anca dell'avversario.",
+            "Siediti a terra VICINO al tuo tallone dell'altra gamba (non lontano), tenendo le prese.",
+            "Mentre ti siedi tira l'avversario verso di te con le braccia.",
+            "Porta le gambe intorno alla sua vita e incrocia le caviglie: guardia chiusa."
+          ],
+          "dettagli_chiave": [
+            "Ti siedi, non salti: tirare la guardia saltando addosso (flying guard) è pericoloso.",
+            "Le prese prima di sederti: se ti siedi senza prese, l'avversario resta in piedi e passa facilmente.",
+            "In gara IBJJF devi avere almeno una presa sull'avversario prima di tirare la guardia; la guardia tirata non dà punti."
+          ],
+          "errori_comuni": [
+            "Sedersi lontano e lasciare all'avversario spazio per passare.",
+            "Tirare la guardia senza prese.",
+            "Buttarsi indietro di schiena senza piede sull'anca."
+          ],
+          "sicurezza": "Siediti in modo controllato; mai saltare con le gambe sulla vita di un compagno in piedi.",
+          "collegamenti": [
+            "closed-guard",
+            "grips-basic",
+            "closed-guard-bottom-control"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ for Beginners: How To Properly Pull Guard in Brazilian Jiu Jitsu (2020 Tutorial)",
+              "url": "https://www.youtube.com/watch?v=JDJYWBbzspQ",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Alliance Jiu Jitsu | Knoxville TN",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Intro to BJJ: How to Pull Guard For Defense and Offense (into a Tripod Sweep)",
+              "url": "https://www.youtube.com/watch?v=4mj2Y7VTuMo",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Bellingham BJJ",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "how to pull guard BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=how+to+pull+guard+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo tirare la guardia jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+tirare+la+guardia+jiu+jitsu",
+          "illustrazione": "A seduto a terra con un piede sull'anca di B, mani su bavero e manica, B in piedi piegato in avanti tirato verso A."
+        }
+      ]
+    },
+    {
+      "id": "posizioni",
+      "ordine": 6,
+      "titolo": "Posizioni e gerarchia",
+      "descrizione": "Le posizioni base del BJJ e quanto 'valgono'. Regola: prima la posizione, poi la sottomissione.",
+      "video_modulo": [
+        {
+          "titolo": "JIU JITSU BRASILIANO: Le tecniche di base per la lotta a terra",
+          "url": "https://www.youtube.com/watch?v=lzzjpcxM3r8",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "Le basi del BRAZILIAN JIU JITSU \"il Controllo dell'avversario\"",
+          "url": "https://www.youtube.com/watch?v=3-4wDLk_EK8",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "Every Jiu Jitsu Position Explained",
+          "url": "https://www.youtube.com/watch?v=WEiWEDgeSl0",
+          "lingua": "en",
+          "verificato": true,
+          "canale": "SXQuests",
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "The first 5 positions every bjj white belt should learn",
+          "url": "https://www.youtube.com/watch?v=g4ijKxFKO8A",
+          "lingua": "en",
+          "verificato": true,
+          "canale": "Jedi Does Jiujitsu",
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "ibjjf-points",
+          "nome": "Punteggi e gerarchia delle posizioni (IBJJF)",
+          "nomi_alternativi": [
+            "Pontuação",
+            "Points system"
+          ],
+          "categoria": "nomenclatura",
+          "livello": 1,
+          "obiettivo": "Capire quali posizioni sono migliori e perché: la gerarchia guida le tue scelte anche in allenamento.",
+          "passaggi": [
+            "Proiezione (queda) che porta l'avversario a terra e te sopra: 2 punti.",
+            "Sweep (raspagem), cioè ribaltare dalla guardia e finire sopra: 2 punti.",
+            "Ginocchio sulla pancia (joelho na barriga): 2 punti.",
+            "Passaggio di guardia (passagem), arrivando al cento chili o al nord-sud: 3 punti.",
+            "Monta (montada) e presa della schiena con i ganci (pegada nas costas): 4 punti ciascuna.",
+            "Le posizioni vanno tenute stabili per 3 secondi; la sottomissione (finalização) vince l'incontro a prescindere dai punti."
+          ],
+          "dettagli_chiave": [
+            "Gerarchia indicativa dal peggio al meglio per chi sta sopra: guardia chiusa (sotto c'è chi attacca) → mezza guardia → cento chili / nord-sud → ginocchio sulla pancia → monta → schiena.",
+            "Per chi sta sotto la priorità è inversa: prima evita schiena e monta, poi recupera la guardia.",
+            "Esistono anche vantaggi (vantagem: quasi-punti) e penalità per passività. Le regole cambiano negli anni: controlla il regolamento IBJJF aggiornato prima di una gara."
+          ],
+          "errori_comuni": [
+            "Cercare la sottomissione da una posizione instabile e perdere la posizione.",
+            "Pensare che stare in guardia chiusa sotto sia 'perdere': è una posizione d'attacco.",
+            "Dare la schiena per evitare il cento chili."
+          ],
+          "sicurezza": "Slam, leve alle gambe avanzate (es. heel hook) e alcune tecniche sono vietate alle cinture bianche in gara: chiedi al professore.",
+          "collegamenti": [
+            "closed-guard",
+            "half-guard",
+            "side-control",
+            "mount",
+            "back-control",
+            "knee-on-belly",
+            "north-south"
+          ],
+          "video": [
+            {
+              "titolo": "Every Jiu Jitsu Position Explained",
+              "url": "https://www.youtube.com/watch?v=WEiWEDgeSl0",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "SXQuests",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "IBJJF points system explained BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=IBJJF+points+system+explained+BJJ",
+          "youtube_query_it": "regolamento IBJJF punteggi spiegato italiano jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=regolamento+IBJJF+punteggi+spiegato+italiano+jiu+jitsu",
+          "illustrazione": "Scala verticale (piramide) di posizioni: in basso guardia chiusa, poi mezza guardia, cento chili, ginocchio sulla pancia, monta, in cima presa della schiena; accanto i punti 0-3-2-4-4."
+        },
+        {
+          "id": "closed-guard",
+          "nome": "Guardia chiusa",
+          "nomi_alternativi": [
+            "Guarda fechada",
+            "Closed guard",
+            "Full guard"
+          ],
+          "categoria": "posizione",
+          "livello": 1,
+          "obiettivo": "Controllare chi ti sta sopra con le gambe chiuse intorno alla sua vita, e attaccarlo da sotto.",
+          "passaggi": [
+            "Chi sta sotto è sulla schiena, le gambe avvolgono la vita di chi sta sopra, caviglie incrociate dietro la sua schiena.",
+            "Chi sta sopra è in ginocchio tra le gambe di chi sta sotto.",
+            "Sotto: tira con le gambe (talloni verso il sedere) e con le prese per rompere la postura di chi sta sopra.",
+            "Sopra: postura dritta, mani sulle anche/cintura di chi sta sotto, obiettivo aprire la guardia e passare.",
+            "Da qui chi sta sotto ha sweep (hip bump, scissor, flower) e sottomissioni (kimura, armlock, triangolo, strangolamento col bavero)."
+          ],
+          "dettagli_chiave": [
+            "Per chi sta sotto è la posizione d'attacco più importante del BJJ.",
+            "Il controllo viene da gambe che tirano e prese che rompono la postura: guardia chiusa 'passiva' = guardia che si apre.",
+            "Non vale punti di per sé."
+          ],
+          "errori_comuni": [
+            "Sotto: incrociare le caviglie e restare fermi, piatti, senza rompere la postura.",
+            "Sopra: mettere le mani sul petto di chi sta sotto (braccio esposto all'armlock).",
+            "Sopra: mettere un braccio dentro e uno fuori (triangolo)."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "closed-guard-bottom-control",
+            "closed-guard-posture-top",
+            "hip-bump-sweep",
+            "scissor-sweep",
+            "kimura",
+            "armbar-guard",
+            "triangle"
+          ],
+          "video": [
+            {
+              "titolo": "Le BASI del JIU JITSU brasiliano - LA GUARDIA!",
+              "url": "https://www.youtube.com/watch?v=wBb6QCetH8E",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "3 attacchi di BASE dalla GUARDIA CHIUSA nel Jiu Jitsu Brasiliano",
+              "url": "https://www.youtube.com/watch?v=8yPhI2Dt3ZE",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "closed guard basics BJJ beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=closed+guard+basics+BJJ+beginners",
+          "youtube_query_it": "Meraki Dojo guardia chiusa basi jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+guardia+chiusa+basi+jiu+jitsu",
+          "illustrazione": "A sdraiato sulla schiena con le gambe incrociate intorno alla vita di B; B in ginocchio tra le gambe di A, busto eretto, mani sulle anche di A."
+        },
+        {
+          "id": "half-guard",
+          "nome": "Mezza guardia",
+          "nomi_alternativi": [
+            "Meia guarda",
+            "Half guard"
+          ],
+          "categoria": "posizione",
+          "livello": 2,
+          "obiettivo": "Da sotto: intrappolare una gamba di chi sta sopra per impedirgli di passare e preparare sweep o recupero della guardia.",
+          "passaggi": [
+            "Chi sta sotto intrappola UNA gamba di chi sta sopra tra le sue gambe (gambe incrociate o a 'triangolo' intorno alla sua gamba).",
+            "Sotto: mettiti sul fianco, mai piatto sulla schiena, rivolto verso l'avversario.",
+            "Sotto: cerca l'underhook (il tuo braccio passa sotto l'ascella di chi sta sopra, dal lato della gamba intrappolata) oppure metti il ginocchio come scudo (knee shield) tra i corpi.",
+            "Sopra: cerca il cross-face (avambraccio sotto il viso) e l'underhook per schiacciare chi sta sotto e liberare la gamba.",
+            "Chi vince la lotta per l'underhook di solito vince la posizione."
+          ],
+          "dettagli_chiave": [
+            "Sotto, sul fianco con underhook: puoi andare sotto e ribaltare o prendere la schiena.",
+            "Sotto, piatto con cross-face subito: la posizione è persa, ritorna sul fianco con shrimp e telai.",
+            "È la posizione di passaggio tra guardia e cento chili: da sopra liberare la gamba = 3 punti."
+          ],
+          "errori_comuni": [
+            "Restare piatti sulla schiena con la testa girata dal lato sbagliato.",
+            "Lasciare l'underhook all'avversario.",
+            "Pensare solo a stringere la gamba senza muoversi."
+          ],
+          "sicurezza": "Attenzione al ginocchio intrappolato: chi sta sopra non forzi torsioni strane per liberarlo.",
+          "collegamenti": [
+            "closed-guard",
+            "side-control",
+            "elbow-knee-escape",
+            "knee-slice",
+            "shrimp"
+          ],
+          "video": [
+            {
+              "titolo": "Half Guard - Beginner's Fundamentals - www.gracienewjersey.com - Professor David Adiv",
+              "url": "https://www.youtube.com/watch?v=Lu8SLlvtdxc",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Fighterzone",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Half Guard: Getting the under hook.",
+              "url": "https://www.youtube.com/watch?v=JK_XpsTv42k",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Donny Blue",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "half guard bottom basics underhook BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=half+guard+bottom+basics+underhook+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo mezza guardia meia guarda",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+mezza+guardia+meia+guarda",
+          "illustrazione": "A sdraiato sul fianco con le gambe che intrappolano la gamba destra di B; B sopra, busto sul petto di A; braccio sinistro di A sotto l'ascella di B."
+        },
+        {
+          "id": "side-control",
+          "nome": "Cento chili",
+          "nomi_alternativi": [
+            "Cem quilos / 100 kg",
+            "Side control",
+            "Controllo laterale"
+          ],
+          "categoria": "posizione",
+          "livello": 1,
+          "obiettivo": "Da sopra: controllare l'avversario di traverso, petto su petto, dopo aver passato la guardia.",
+          "passaggi": [
+            "Chi sta sopra è perpendicolare a chi sta sotto, petto contro il suo petto.",
+            "Braccio vicino alla testa: cross-face (avambraccio/spalla sotto il viso che gli gira la testa dall'altra parte) oppure braccio sotto la testa.",
+            "L'altro braccio controlla l'anca vicina (gomito incollato al suo fianco) o fa underhook sul braccio lontano.",
+            "Ginocchia a terra vicine al suo corpo (una all'anca, una alla spalla), oppure anche basse con le gambe aperte (variante 'sprawl').",
+            "Peso sul petto di chi sta sotto, non sulle tue ginocchia."
+          ],
+          "dettagli_chiave": [
+            "Testa e anca: chi controlla testa e anche dell'avversario controlla la posizione.",
+            "Non dare spazio tra il tuo gomito e il suo fianco: lì infila il ginocchio per recuperare la guardia.",
+            "Da qui: americana, kimura, ginocchio sulla pancia, monta, nord-sud."
+          ],
+          "errori_comuni": [
+            "Sopra: stare alti sulle ginocchia con il peso lontano.",
+            "Sopra: lasciare spazio vicino all'anca.",
+            "Sotto: girarsi a pancia in giù dando la schiena."
+          ],
+          "sicurezza": "Chi sta sopra non preme l'avambraccio sulla trachea o sul viso con violenza: pressione sì, colpi no.",
+          "collegamenti": [
+            "side-control-escape",
+            "americana",
+            "kimura",
+            "knee-on-belly",
+            "mount",
+            "north-south"
+          ],
+          "video": [
+            {
+              "titolo": "Proiezione di base con passaggio di guardia e controllo laterale #bjj #artimarziali #jiujitsu",
+              "url": "https://www.youtube.com/watch?v=VPhh4Bi4iSw",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Super Basic BJJ Side Control (And 18 Advanced Variations)",
+              "url": "https://www.youtube.com/watch?v=z6nR8ZU1zCE",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Stephan Kesting",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "side control basics BJJ beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=side+control+basics+BJJ+beginners",
+          "youtube_query_it": "Meraki Dojo controllo laterale cento chili",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+controllo+laterale+cento+chili",
+          "illustrazione": "A sdraiato sulla schiena; B perpendicolare sopra, petto sul petto di A, braccio sotto la testa di A e gomito contro l'anca di A, ginocchia a terra vicino al fianco di A."
+        },
+        {
+          "id": "mount",
+          "nome": "Monta",
+          "nomi_alternativi": [
+            "Montada",
+            "Mount",
+            "Full mount"
+          ],
+          "categoria": "posizione",
+          "livello": 1,
+          "obiettivo": "Da sopra: stare seduto sul torso dell'avversario, la posizione di controllo più forte dopo la schiena.",
+          "passaggi": [
+            "Chi sta sopra è seduto sul torso di chi sta sotto, rivolto verso la sua testa.",
+            "Ginocchia a terra vicine ai suoi fianchi (le ginocchia 'stringono' il corpo), piedi agganciati sotto le sue cosce (grapevine) o ai fianchi.",
+            "Anche basse e pesanti, busto leggermente avanti; mani a terra larghe per base se ti fa il ponte.",
+            "Monta bassa per stabilizzare; monta alta (ginocchia sotto le sue ascelle) per attaccare le braccia.",
+            "Da qui: americana, armlock dalla monta, strangolamento col bavero."
+          ],
+          "dettagli_chiave": [
+            "Peso sulle anche, non sulle ginocchia o sui piedi.",
+            "Base larga con le mani quando l'avversario fa il ponte: non farti ribaltare.",
+            "Sali in monta alta solo quando le sue braccia sono lontane dai fianchi."
+          ],
+          "errori_comuni": [
+            "Stare seduti dritti e alti: un ponte e sei ribaltato.",
+            "Ginocchia larghe e staccate dal suo corpo (entra il gomito).",
+            "Infilare le mani al collo con le braccia tese e senza base."
+          ],
+          "sicurezza": "Chi sta sotto non spinge con le braccia tese sul petto di chi sta sopra (armlock).",
+          "collegamenti": [
+            "upa-escape",
+            "elbow-knee-escape",
+            "americana",
+            "armbar-mount",
+            "cross-collar-choke",
+            "back-control"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ Basics: How To Dramatically Improve Your Mount Control",
+              "url": "https://www.youtube.com/watch?v=ASNacVR79s8",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Five Deadly Venoms Martial Arts",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Easily Control The Mount Position",
+              "url": "https://www.youtube.com/watch?v=gUf0UsJEZG8",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "JonThomasBJJ",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "mount control basics BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=mount+control+basics+BJJ",
+          "youtube_query_it": "Meraki Dojo montada monta controllo jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+montada+monta+controllo+jiu+jitsu",
+          "illustrazione": "A sdraiato sulla schiena; B seduto a cavalcioni sul petto/addome di A, ginocchia a terra ai lati del busto di A, mani a terra larghe."
+        },
+        {
+          "id": "back-control",
+          "nome": "Presa della schiena",
+          "nomi_alternativi": [
+            "Pegada nas costas",
+            "Back control",
+            "Back mount"
+          ],
+          "categoria": "posizione",
+          "livello": 2,
+          "obiettivo": "Controllare l'avversario da dietro: la posizione più forte del BJJ, da cui strangolare.",
+          "passaggi": [
+            "Sei dietro l'avversario, il tuo petto incollato alla sua schiena.",
+            "Seatbelt ('cintura di sicurezza'): un braccio passa sopra la sua spalla, l'altro sotto la sua ascella dall'altro lato, le mani si stringono davanti al suo petto.",
+            "Ganci: i talloni entrano all'interno delle sue cosce (piedi dentro, sopra le ginocchia).",
+            "La tua testa è incollata alla sua, dal lato del braccio che passa sotto l'ascella.",
+            "Da qui: strangolamento da dietro (mata-leão) o col bavero."
+          ],
+          "dettagli_chiave": [
+            "NON incrociare le caviglie davanti a lui: ti fa una leva alla caviglia/piede schiacciandole.",
+            "Il petto incollato conta più dei ganci: se si stacca, scivola via.",
+            "In gara: 4 punti con entrambi i ganci (verifica le regole aggiornate per il 'triangolo di gambe' sul corpo)."
+          ],
+          "errori_comuni": [
+            "Incrociare i piedi.",
+            "Allentare la seatbelt per cercare subito lo strangolamento.",
+            "Lasciare che scivoli con le spalle a terra (finisci sotto)."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "rear-naked-choke",
+            "back-escape",
+            "mount"
+          ],
+          "video": [
+            {
+              "titolo": "Presa della schiena e strangolamento - BJJ Mestre BATATINHA #jiujitsu #bjj",
+              "url": "https://www.youtube.com/watch?v=hkf5AVJ4FjY",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Beginner Course 3.6 - Understanding Jiu Jitsu Back Control",
+              "url": "https://www.youtube.com/watch?v=XUfMdJL5b6o",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Chad “The Dad” Myers",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Seatbelt Control, Taking the Back, Rear Naked Choke",
+              "url": "https://www.youtube.com/watch?v=N_rQ0kuir6E",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "MGInActionOnline",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "back control seatbelt hooks BJJ fundamentals",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=back+control+seatbelt+hooks+BJJ+fundamentals",
+          "youtube_query_it": "Meraki Dojo presa della schiena jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+presa+della+schiena+jiu+jitsu",
+          "illustrazione": "B seduto a terra; A dietro di lui con il petto sulla sua schiena, un braccio sopra la spalla e uno sotto l'ascella di B con le mani unite sul petto, talloni agganciati all'interno delle cosce di B."
+        },
+        {
+          "id": "knee-on-belly",
+          "nome": "Ginocchio sulla pancia",
+          "nomi_alternativi": [
+            "Joelho na barriga",
+            "Knee on belly",
+            "Knee ride"
+          ],
+          "categoria": "posizione",
+          "livello": 2,
+          "obiettivo": "Da sopra: controllare con il ginocchio sull'addome, posizione mobile che apre la strada alla monta e alle sottomissioni.",
+          "passaggi": [
+            "Dal cento chili, appoggia lo stinco/ginocchio (es. destro) di traverso sull'addome dell'avversario, piede dietro vicino al suo fianco.",
+            "L'altra gamba è tesa e larga, piede a terra per base, lontana dalle sue mani.",
+            "Una mano afferra il bavero lontano, l'altra la cintura o i pantaloni (gi), oppure spalla e anca (no-gi).",
+            "Il peso va sul ginocchio quanto serve, il busto è alto e mobile.",
+            "Se ti spinge il ginocchio, passa in monta o torna al cento chili."
+          ],
+          "dettagli_chiave": [
+            "Il ginocchio sta sulla pancia/basso torace, non sullo sterno o sulle costole fluttuanti con tutto il peso.",
+            "Posizione dinamica: segui i movimenti dell'avversario.",
+            "Vale 2 punti in gara se tenuta 3 secondi."
+          ],
+          "errori_comuni": [
+            "Mettere il ginocchio sul petto e restare fermi (si ribalta facilmente).",
+            "Lasciare la gamba di base vicina, a portata delle sue mani.",
+            "Buttare il ginocchio addosso con un colpo."
+          ],
+          "sicurezza": "Appoggia il ginocchio con controllo: con compagni leggeri o nuovi riduci molto il peso.",
+          "collegamenti": [
+            "side-control",
+            "mount",
+            "armbar-mount"
+          ],
+          "video": [
+            {
+              "titolo": "Knee on Belly Position | BJJ Tutorial – Coach Nic Gregoriades",
+              "url": "https://www.youtube.com/watch?v=_CoRzxmgCYM",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Coach Nic G Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "knee on belly position BJJ basics",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=knee+on+belly+position+BJJ+basics",
+          "youtube_query_it": "Meraki Dojo ginocchio sulla pancia joelho na barriga",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+ginocchio+sulla+pancia+joelho+na+barriga",
+          "illustrazione": "A sdraiato sulla schiena; B sopra quasi in piedi, ginocchio destro sull'addome di A, gamba sinistra tesa e larga, mani su bavero e cintura di A."
+        },
+        {
+          "id": "north-south",
+          "nome": "Nord-sud",
+          "nomi_alternativi": [
+            "Norte-sul",
+            "North-south"
+          ],
+          "categoria": "posizione",
+          "livello": 2,
+          "obiettivo": "Da sopra: controllare l'avversario testa contro testa, petto sul petto, in direzione opposta.",
+          "passaggi": [
+            "Chi sta sopra è sopra la testa di chi sta sotto, in direzione opposta (la tua testa verso il suo bacino).",
+            "Petto sul suo petto, peso pesante, gomiti vicini ai suoi fianchi/braccia.",
+            "Ginocchia a terra vicino alla sua testa o gambe larghe all'indietro (sprawl) per pressione.",
+            "Da qui: kimura nord-sud, ritorno al cento chili, strangolamenti nord-sud."
+          ],
+          "dettagli_chiave": [
+            "Si arriva spesso girando intorno alla testa dal cento chili.",
+            "Controlla le braccia: se riesce a infilare i gomiti sotto di te, scappa.",
+            "Non vale punti di per sé, tranne se raggiunto passando la guardia."
+          ],
+          "errori_comuni": [
+            "Stare alti con il peso sulle ginocchia.",
+            "Lasciare le sue braccia libere di spingere sulle anche.",
+            "Restare fermi senza attaccare."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "side-control",
+            "kimura"
+          ],
+          "video": [
+            {
+              "titolo": "North South Position Fundamentals for BJJ | Jiu Jitsu Tutorial",
+              "url": "https://www.youtube.com/watch?v=qJ67tt9YS4Q",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Coach Nic G Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Beginners Tutorial - North South Kimura",
+              "url": "https://www.youtube.com/watch?v=nPie9yUU4LM",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Chess Club Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "north south position BJJ basics",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=north+south+position+BJJ+basics",
+          "youtube_query_it": "Meraki Dojo nord sud norte sul jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+nord+sud+norte+sul+jiu+jitsu",
+          "illustrazione": "A sdraiato sulla schiena; B sopra in direzione opposta, petto sul petto di A, testa di B sopra l'addome di A, ginocchia di B ai lati della testa di A."
+        }
+      ]
+    },
+    {
+      "id": "guardia-chiusa",
+      "ordine": 7,
+      "titolo": "Guardia chiusa: postura e controllo",
+      "descrizione": "Come stare DENTRO la guardia (sopra) senza farti attaccare e come controllare da sotto rompendo la postura.",
+      "video_modulo": [
+        {
+          "titolo": "Le BASI del JIU JITSU brasiliano - LA GUARDIA!",
+          "url": "https://www.youtube.com/watch?v=wBb6QCetH8E",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "closed-guard-posture-top",
+          "nome": "Postura dentro la guardia chiusa",
+          "nomi_alternativi": [
+            "Postura na guarda",
+            "Posture in closed guard"
+          ],
+          "categoria": "guardia chiusa",
+          "livello": 1,
+          "obiettivo": "Restare al sicuro dentro la guardia chiusa dell'avversario e preparare l'apertura.",
+          "passaggi": [
+            "Ginocchia larghe e piedi sulle punte o a collo del piede, ginocchia vicine al suo sedere.",
+            "Busto dritto, schiena dritta, anche avanti, testa alta: il peso sta sulle anche, non in avanti.",
+            "Mani: entrambe premono sul suo addome/cintura o una afferra i due baveri al petto e l'altra la cintura/anca.",
+            "Gomiti stretti e vicini al corpo, dentro le sue ginocchia.",
+            "Se rompe la postura tirandoti giù, rimetti le mani sulle anche e torna dritto prima di fare altro."
+          ],
+          "dettagli_chiave": [
+            "Postura prima di tutto: con la postura rotta non puoi passare e subisci attacchi.",
+            "Le due braccia sempre entrambe dentro o entrambe 'protette': un braccio dentro e uno fuori = triangolo.",
+            "Mai appoggiare le mani a terra lontano o sul suo petto con il braccio teso (kimura e armlock)."
+          ],
+          "errori_comuni": [
+            "Piegarsi in avanti con la testa bassa.",
+            "Mettere una mano a terra vicino alle sue anche (kimura, hip bump).",
+            "Restare fermi dentro la guardia senza un piano per aprirla."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "closed-guard",
+            "closed-guard-open-kneeling",
+            "closed-guard-open-standing"
+          ],
+          "video": [
+            {
+              "titolo": "How to Stand Up in Closed Guard Vs An Opponent Trying Break Your Posture",
+              "url": "https://www.youtube.com/watch?v=j3AKfWEhOH8",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Stephan Kesting",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "posture in closed guard BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=posture+in+closed+guard+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo postura nella guardia chiusa",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+postura+nella+guardia+chiusa",
+          "illustrazione": "A sotto in guardia chiusa; B in ginocchio con busto eretto, mani premute sull'addome di A, gomiti stretti, testa alta."
+        },
+        {
+          "id": "closed-guard-bottom-control",
+          "nome": "Rompere la postura dalla guardia chiusa",
+          "nomi_alternativi": [
+            "Quebrar a postura",
+            "Breaking posture"
+          ],
+          "categoria": "guardia chiusa",
+          "livello": 1,
+          "obiettivo": "Da sotto: tirare giù l'avversario per controllarlo e creare attacchi.",
+          "passaggi": [
+            "Afferra i suoi polsi o maniche (gi) per toglierli dalle tue anche.",
+            "Contemporaneamente tira con le gambe: talloni verso il tuo sedere, ginocchia verso il tuo petto.",
+            "Quando cade in avanti, controlla la testa (mano dietro la nuca) o il bavero, oppure fai overhook su un braccio.",
+            "Tienilo vicino: petto vicino al tuo, testa bassa.",
+            "Da qui prepari armlock, triangolo, kimura, strangolamento col bavero o sweep."
+          ],
+          "dettagli_chiave": [
+            "Braccia e gambe lavorano insieme: tiri con le gambe nello stesso momento in cui togli le sue mani.",
+            "Spostare le anche leggermente di lato (angolo) apre quasi tutti gli attacchi.",
+            "Guardia chiusa = guardia attiva, sempre."
+          ],
+          "errori_comuni": [
+            "Incrociare le caviglie e aspettare.",
+            "Tirare solo con le braccia (lui è più forte con la postura).",
+            "Restare perfettamente dritti sotto, senza angolo."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "closed-guard",
+            "kimura",
+            "armbar-guard",
+            "triangle",
+            "hip-bump-sweep",
+            "scissor-sweep"
+          ],
+          "video": [
+            {
+              "titolo": "How to Break Posture in Closed Guard",
+              "url": "https://www.youtube.com/watch?v=KJ5zWkGROM0",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Stephan Kesting",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Closed Guard: Breaking Posture and the Arm Drag",
+              "url": "https://www.youtube.com/watch?v=dOw2OZvIT5E",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "The Forge Brazilian Jiu Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "how to break posture closed guard BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=how+to+break+posture+closed+guard+BJJ",
+          "youtube_query_it": "Meraki Dojo rompere la postura guardia chiusa",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+rompere+la+postura+guardia+chiusa",
+          "illustrazione": "A sotto in guardia chiusa tira B verso di sé: B è piegato in avanti con il petto vicino a quello di A, mano di A dietro la nuca di B."
+        }
+      ]
+    },
+    {
+      "id": "passaggi",
+      "ordine": 8,
+      "titolo": "Passaggi di guardia base",
+      "descrizione": "Aprire la guardia chiusa e superare le gambe dell'avversario per arrivare al cento chili (3 punti).",
+      "video_modulo": [
+        {
+          "titolo": "Le BASI del JIU JITSU brasiliano - comprensione del \"passaggio di guardia\"",
+          "url": "https://www.youtube.com/watch?v=WbNWmr2IA7c",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "DRILLS di base per PASSAGGIO DI GUARDIA #jiujitsu",
+          "url": "https://www.youtube.com/watch?v=er2pMLIGY3Q",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "2 esercizi per il passaggio di guardia / cintura bianca #bjj #jiujitsu #artimarziali",
+          "url": "https://www.youtube.com/watch?v=yqgiDxx6SCg",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "closed-guard-open-kneeling",
+          "nome": "Aprire la guardia chiusa in ginocchio",
+          "nomi_alternativi": [
+            "Abrir a guarda de joelhos",
+            "Opening closed guard from knees"
+          ],
+          "categoria": "passaggio",
+          "livello": 2,
+          "obiettivo": "Aprire le gambe incrociate dell'avversario restando in ginocchio, in sicurezza.",
+          "passaggi": [
+            "Postura dritta dentro la guardia (vedi postura).",
+            "Una mano blocca entrambi i baveri al centro del suo petto (o il suo addome), l'altra sull'anca.",
+            "Porta un ginocchio (es. destro) avanti al centro, sotto il suo coccige; l'altra gamba fa un passo indietro e in fuori, ad angolo.",
+            "Mantenendo la postura alta, spingi con il gomito/mano sulla sua coscia dal lato della gamba indietro, verso il basso.",
+            "Le caviglie si aprono: blocca subito una gamba con il gomito e inizia il passaggio (es. knee slice)."
+          ],
+          "dettagli_chiave": [
+            "Postura e angolo aprono la guardia, non la forza delle braccia.",
+            "Gomiti dentro le sue ginocchia sempre.",
+            "Appena si apre, controlla le gambe: guardia aperta non controllata = di nuovo in guardia."
+          ],
+          "errori_comuni": [
+            "Spingere sulla coscia con la postura rotta.",
+            "Allargare un braccio fuori dalle sue gambe (triangolo).",
+            "Aprire e restare fermi senza continuare il passaggio."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "closed-guard-posture-top",
+            "knee-slice",
+            "toreando"
+          ],
+          "video": [
+            {
+              "titolo": "Come Aprire la Guardia Chiusa (Anche ai più Pesanti!)",
+              "url": "https://www.youtube.com/watch?v=laAsXc9VEjU",
+              "canale": "Open Dojo | Carmelo Guglielmino",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Intro to BJJ: Opening the Closed Guard From the Knees",
+              "url": "https://www.youtube.com/watch?v=IjVoAPrVfHw",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Bellingham BJJ",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Opening The Closed Guard - Jiu Jitsu Basics",
+              "url": "https://www.youtube.com/watch?v=KSMvyTz8a0I",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "BJJ Fanatics",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "opening closed guard from knees BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=opening+closed+guard+from+knees+BJJ",
+          "youtube_query_it": "Meraki Dojo aprire la guardia chiusa in ginocchio",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+aprire+la+guardia+chiusa+in+ginocchio",
+          "illustrazione": "A sotto in guardia chiusa; B in ginocchio, ginocchio destro avanti sotto il sedere di A, gamba sinistra indietro ad angolo, mano sinistra che spinge giù la coscia di A."
+        },
+        {
+          "id": "closed-guard-open-standing",
+          "nome": "Aprire la guardia chiusa in piedi",
+          "nomi_alternativi": [
+            "Abrir a guarda em pé",
+            "Standing guard break"
+          ],
+          "categoria": "passaggio",
+          "livello": 2,
+          "obiettivo": "Aprire la guardia alzandosi in piedi e usando la gravità.",
+          "passaggi": [
+            "Prese: una mano blocca i baveri/l'addome al centro, l'altra sull'anca o sulla manica.",
+            "Porta in avanti un piede (es. destro) accanto al suo fianco, poi alzati in piedi con schiena dritta, mantenendo la presa sul petto.",
+            "Piedi larghi, ginocchia leggermente piegate, anche avanti: il suo sedere si stacca da terra.",
+            "Fai un piccolo passo indietro con una gamba e spingi la sua coscia verso il basso con la mano: le caviglie si aprono.",
+            "Controlla subito le gambe e prosegui con il toreando o un altro passaggio."
+          ],
+          "dettagli_chiave": [
+            "Alzati con la schiena dritta e la presa fissa sul suo petto: se resti piegato ti tira giù.",
+            "Attenzione al braccio teso sul petto (armlock): gomito vicino al corpo.",
+            "Funziona molto bene contro guardie chiuse forti."
+          ],
+          "errori_comuni": [
+            "Alzarsi piegati in avanti.",
+            "Mettere i piedi troppo vicini (scissor sweep / hip bump).",
+            "Sollevarlo e lasciarlo cadere (slam: vietato e pericoloso)."
+          ],
+          "sicurezza": "Non sollevare mai il compagno per poi sbatterlo a terra.",
+          "collegamenti": [
+            "closed-guard-posture-top",
+            "toreando",
+            "technical-standup"
+          ],
+          "video": [
+            {
+              "titolo": "No Gi BJJ Beginners Tutorial - Opening Closed Guard Standing Up",
+              "url": "https://www.youtube.com/watch?v=nGaJmA-DYnE",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Chess Club Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Basics Accelerator - Closed Guard - Bottom - Standing Opponent",
+              "url": "https://www.youtube.com/watch?v=onAEe7R4XhI",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Journey Brazilian Jiu Jitsu Academy",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "standing closed guard break BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=standing+closed+guard+break+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo aprire guardia chiusa in piedi",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+aprire+guardia+chiusa+in+piedi",
+          "illustrazione": "A sotto con le gambe chiuse intorno a B; B in piedi con schiena dritta, mano sinistra sul petto di A, il sedere di A sollevato da terra."
+        },
+        {
+          "id": "toreando",
+          "nome": "Passaggio toreando",
+          "nomi_alternativi": [
+            "Toreando",
+            "Torreando",
+            "Bullfighter pass"
+          ],
+          "categoria": "passaggio",
+          "livello": 2,
+          "obiettivo": "Superare la guardia aperta controllando le gambe dell'avversario e girando intorno a esse, come un torero.",
+          "passaggi": [
+            "In piedi davanti all'avversario in guardia aperta, afferra i suoi pantaloni all'altezza delle ginocchia (gi) o le ginocchia/stinchi (no-gi).",
+            "Spingi le sue gambe verso il tatami e di lato (es. verso la tua destra), schiacciandole.",
+            "Contemporaneamente muoviti nella direzione opposta (verso sinistra), girando intorno ai suoi piedi.",
+            "Lascia le gambe e scendi con il petto sul suo petto, arrivando al cento chili.",
+            "Stabilizza: cross-face e controllo dell'anca."
+          ],
+          "dettagli_chiave": [
+            "Spingi le gambe giù e di lato, ti muovi tu dall'altra parte: due movimenti opposti.",
+            "Gomiti vicini al corpo, postura dritta, non chinarti sopra i suoi piedi.",
+            "Arriva al cento chili subito, prima che rimetta un ginocchio in mezzo."
+          ],
+          "errori_comuni": [
+            "Stare troppo vicino: ti mette i piedi sulle anche/biceps.",
+            "Passare senza controllare le gambe: lui gira e ti rimette in guardia.",
+            "Finire il passaggio senza schiacciare (si gira e recupera)."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "closed-guard-open-standing",
+            "side-control",
+            "knee-slice"
+          ],
+          "video": [
+            {
+              "titolo": "Toreando Pass (Bullfighter Pass) Tutorial | Prof. Rafaello Oliveira | Houzn BJJ 365",
+              "url": "https://www.youtube.com/watch?v=r1u2dc5QEMc",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Houzn Jiu Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Toreando Pass by Kyle Sleeman",
+              "url": "https://www.youtube.com/watch?v=Bcdc55dVCw0",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "BJJ Fanatics",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "toreando pass bullfighter BJJ basics",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=toreando+pass+bullfighter+BJJ+basics",
+          "youtube_query_it": "Meraki Dojo passaggio toreando",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+passaggio+toreando",
+          "illustrazione": "A sulla schiena con le gambe sollevate; B in piedi che afferra le ginocchia di A e le spinge verso la propria destra mentre si sposta a sinistra."
+        },
+        {
+          "id": "knee-slice",
+          "nome": "Passaggio di ginocchio (knee slice)",
+          "nomi_alternativi": [
+            "Joelho atravessado",
+            "Knee slice",
+            "Knee cut"
+          ],
+          "categoria": "passaggio",
+          "livello": 2,
+          "obiettivo": "Tagliare in diagonale sopra la coscia dell'avversario con il ginocchio per arrivare al cento chili.",
+          "passaggi": [
+            "Dalla guardia aperta o mezza guardia, controlla il bavero/collo con una mano (o underhook) e il braccio o il pantalone con l'altra.",
+            "Porta il ginocchio (es. destro) sopra la sua coscia destra, in diagonale, verso il tatami dall'altro lato.",
+            "La gamba sinistra resta indietro e larga per base; il peso va sul ginocchio che taglia e sul suo petto.",
+            "Fai scivolare il ginocchio lungo la sua coscia fino al tatami, con il petto basso verso di lui.",
+            "Libera la gamba e stabilizza in cento chili con cross-face e controllo dell'anca."
+          ],
+          "dettagli_chiave": [
+            "Il controllo della parte alta (testa/underhook) impedisce che si giri verso di te.",
+            "Petto basso e pesante: se resti alto ti fa il ginocchio-scudo o ti prende la schiena.",
+            "La gamba dietro tiene la base e impedisce che ti tiri in mezza guardia."
+          ],
+          "errori_comuni": [
+            "Restare dritti con il busto mentre si taglia.",
+            "Lasciare il suo braccio libero di fare underhook.",
+            "Fermarsi a metà con il piede ancora intrappolato."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "closed-guard-open-kneeling",
+            "half-guard",
+            "side-control",
+            "toreando"
+          ],
+          "video": [
+            {
+              "titolo": "Top 6 Knee Cut Pass Variations - BJJ Fundamentals",
+              "url": "https://www.youtube.com/watch?v=I66SzufFJT0",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "MMA Leech",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Basic Fundamentals Of The Knee Slice Position by Tom DeBlass",
+              "url": "https://www.youtube.com/watch?v=RGS3qJNyjGU",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "BJJ Fanatics",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "knee slice pass BJJ fundamentals",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=knee+slice+pass+BJJ+fundamentals",
+          "youtube_query_it": "Meraki Dojo passaggio knee slice joelho atravessado",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+passaggio+knee+slice+joelho+atravessado",
+          "illustrazione": "A sulla schiena; B con il ginocchio destro di traverso sopra la coscia destra di A, gamba sinistra larga indietro, petto basso verso A, mano sul bavero di A."
+        }
+      ]
+    },
+    {
+      "id": "sweep",
+      "ordine": 9,
+      "titolo": "Sweep (ribaltamenti) base",
+      "descrizione": "Ribaltare dalla guardia chiusa e finire sopra: 2 punti e soprattutto cambio di posizione.",
+      "video_modulo": [
+        {
+          "titolo": "Mestre CAVEIRINHA - il miglior ribaltamento da GUARDIA CHIUSA #jiujitsu #artimarziali #bjj",
+          "url": "https://www.youtube.com/watch?v=_FMLjCEJR0Y",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        },
+        {
+          "titolo": "5 Closed Guard Sweeps All Beginners Should Know",
+          "url": "https://www.youtube.com/watch?v=d4mtrEbTl7w",
+          "lingua": "en",
+          "verificato": true,
+          "canale": "The Grapple Lab",
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "hip-bump-sweep",
+          "nome": "Sweep con l'anca (hip bump)",
+          "nomi_alternativi": [
+            "Raspagem de quadril",
+            "Hip bump sweep",
+            "Sit-up sweep"
+          ],
+          "categoria": "sweep",
+          "livello": 1,
+          "obiettivo": "Ribaltare chi ti sta sopra in guardia quando ha la postura dritta, spingendolo con le anche.",
+          "passaggi": [
+            "Funziona quando l'avversario è dritto con la postura alta in guardia chiusa.",
+            "Apri le gambe e siediti verso un lato, appoggiando a terra la mano (es. destra) dietro di te (prima sul gomito, poi sulla mano).",
+            "Il braccio libero (sinistro) passa sopra la spalla e il braccio dell'avversario dallo stesso lato (il suo destro) e lo stringe a te.",
+            "Spingi le anche in alto e contro di lui (bump), ruotando verso il lato del braccio intrappolato.",
+            "Cade su quel lato perché non può appoggiare la mano: finisci in monta."
+          ],
+          "dettagli_chiave": [
+            "Siediti in modo esplosivo e vicino a lui: il bump è con le anche, non con le braccia.",
+            "Il braccio intrappolato è quello su cui lui non può più appoggiarsi: si cade lì.",
+            "Se si difende spingendo indietro, passa al kimura o alla ghigliottina: combo classica."
+          ],
+          "errori_comuni": [
+            "Sedersi senza aprire la guardia.",
+            "Restare lontani con le anche basse a terra.",
+            "Dimenticare di controllare il suo braccio."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "kimura",
+            "mount",
+            "closed-guard-bottom-control"
+          ],
+          "video": [
+            {
+              "titolo": "The Closed Guard - The Hip Bump Sweep",
+              "url": "https://www.youtube.com/watch?v=KI7vAqjYxpc",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "JeanJacquesMachado",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Hip Bump Sweep (Sit-up Sweep) - Closed Guard Bottom",
+              "url": "https://www.youtube.com/watch?v=qhTCQmapk4g",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Tracy Goes Hard",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Basic BJJ: Closed Guard Kimura and Hip Bump Sweep",
+              "url": "https://www.youtube.com/watch?v=ajwomc-qP2Y",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Cole Combat Science ",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "hip bump sweep closed guard BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=hip+bump+sweep+closed+guard+BJJ",
+          "youtube_query_it": "Meraki Dojo raspagem hip bump guardia chiusa",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+raspagem+hip+bump+guardia+chiusa",
+          "illustrazione": "A seduto in diagonale appoggiato sulla mano destra, braccio sinistro avvolto sopra il braccio destro di B, anche di A sollevate contro il petto di B che cade all'indietro di lato."
+        },
+        {
+          "id": "scissor-sweep",
+          "nome": "Sweep a forbice",
+          "nomi_alternativi": [
+            "Raspagem de tesoura",
+            "Scissor sweep"
+          ],
+          "categoria": "sweep",
+          "livello": 1,
+          "obiettivo": "Ribaltare l'avversario 'tagliandolo' con le gambe come una forbice, tirandolo con bavero e manica.",
+          "passaggi": [
+            "(Gi) Afferra la sua manica destra con la mano sinistra e il bavero (in alto, vicino al collo) con la mano destra.",
+            "Apri la guardia e fai un passo dell'anca verso destra, mettendoti sul fianco.",
+            "Lo stinco destro va di traverso sul suo addome/anche (ginocchio verso il suo fianco); la gamba sinistra è a terra, distesa dietro il suo ginocchio destro.",
+            "Tira bavero e manica verso di te per caricare il suo peso sul tuo stinco.",
+            "Forbice: lo stinco spinge verso il lato della manica controllata mentre la gamba a terra falcia il suo ginocchio verso di te; cade sul lato destro (quello della manica).",
+            "Segui il movimento e sali in monta."
+          ],
+          "dettagli_chiave": [
+            "Lato della manica controllata = lato su cui cade (non può appoggiare la mano).",
+            "Il passo dell'anca prima della forbice è fondamentale: devi essere sul fianco.",
+            "Prima tira e carica il peso, poi taglia."
+          ],
+          "errori_comuni": [
+            "Restare piatti sulla schiena.",
+            "Non controllare la manica: appoggia la mano e blocca lo sweep.",
+            "Tagliare con le gambe senza aver tirato l'avversario sopra di te."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "mount",
+            "grips-basic",
+            "shrimp",
+            "closed-guard-bottom-control"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ Breakdown: How to Do the Scissor Sweep",
+              "url": "https://www.youtube.com/watch?v=uyW8-Thkhpo",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Ritchie Yip",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Scissor Sweep from Closed Guard | Beginner Tutorial",
+              "url": "https://www.youtube.com/watch?v=IdD47CqtVq0",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Brazilian Jiu-Jitsu & Self Defense ▪︎ Reza Sharifi",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "scissor sweep closed guard BJJ basics",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=scissor+sweep+closed+guard+BJJ+basics",
+          "youtube_query_it": "Meraki Dojo raspagem de tesoura sweep a forbice",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+raspagem+de+tesoura+sweep+a+forbice",
+          "illustrazione": "A sul fianco sinistro: stinco destro di traverso sull'addome di B, gamba sinistra a terra dietro il ginocchio di B; A tiene bavero e manica di B, B inclinato in avanti."
+        },
+        {
+          "id": "flower-sweep",
+          "nome": "Sweep del pendolo (flower sweep)",
+          "nomi_alternativi": [
+            "Raspagem da flor / pêndulo",
+            "Flower sweep",
+            "Pendulum sweep"
+          ],
+          "categoria": "sweep",
+          "livello": 2,
+          "obiettivo": "Ribaltare l'avversario usando lo slancio di una gamba come un pendolo, controllando braccio e gamba dello stesso lato.",
+          "passaggi": [
+            "Dalla guardia chiusa, controlla la manica/polso destro dell'avversario con la mano sinistra (tiralo verso di te e incollalo al tuo petto).",
+            "Apri la guardia e sposta le anche leggermente di lato, creando un angolo.",
+            "Il braccio destro passa sotto la sua gamba sinistra (dietro il ginocchio o la coscia) e la solleva.",
+            "Slancia la gamba dal lato della gamba agganciata in alto e poi giù con forza, come un pendolo, mentre l'altra gamba spinge sul suo fianco destro.",
+            "Cade sul lato destro (quello del braccio controllato): ruota con lui e finisci in monta."
+          ],
+          "dettagli_chiave": [
+            "Braccio e gamba controllati sono dello stesso lato (il suo destro intrappolato, la sua gamba sinistra sollevata): così non ha appoggi.",
+            "Lo slancio del pendolo dà la potenza, non le braccia.",
+            "Se resiste, l'armlock dalla guardia è spesso lì: combinazione classica."
+          ],
+          "errori_comuni": [
+            "Non controllare il braccio: appoggia la mano e blocca.",
+            "Fare lo sweep piatti, senza angolo.",
+            "Slanciare la gamba poco e senza ritmo."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "armbar-guard",
+            "mount",
+            "closed-guard-bottom-control"
+          ],
+          "video": [
+            {
+              "titolo": "Pendulum Sweep from Full Guard (Effective At Any Level in BJJ)",
+              "url": "https://www.youtube.com/watch?v=F0Qz-DcqxJw",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Chewjitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "5 Closed Guard Sweeps All Beginners Should Know",
+              "url": "https://www.youtube.com/watch?v=d4mtrEbTl7w",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "The Grapple Lab",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "flower sweep pendulum sweep closed guard BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=flower+sweep+pendulum+sweep+closed+guard+BJJ",
+          "youtube_query_it": "Meraki Dojo raspagem pendolo flower sweep",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+raspagem+pendolo+flower+sweep",
+          "illustrazione": "A sulla schiena ad angolo: mano sinistra sulla manica destra di B, braccio destro sotto la gamba sinistra di B, una gamba di A slanciata in alto, B che cade sul lato destro."
+        }
+      ]
+    },
+    {
+      "id": "fughe",
+      "ordine": 10,
+      "titolo": "Fughe base",
+      "descrizione": "Uscire dalle posizioni peggiori: monta, cento chili, schiena. Una cintura bianca che sa scappare impara tutto il resto più in fretta.",
+      "video_modulo": [
+        {
+          "titolo": "DIFESA e RECUPERO della GUARDIA - Brazilian jiu jitsu",
+          "url": "https://www.youtube.com/watch?v=vyLT1DXINwA",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "upa-escape",
+          "nome": "Fuga dalla monta con il ponte (upa)",
+          "nomi_alternativi": [
+            "Upa",
+            "Trap and roll",
+            "Bridge and roll"
+          ],
+          "categoria": "fuga",
+          "livello": 1,
+          "obiettivo": "Ribaltare chi ti è in monta intrappolando braccio e gamba dello stesso lato e facendo il ponte.",
+          "passaggi": [
+            "Proteggi collo e braccia: gomiti stretti, mani vicine al petto.",
+            "Intrappola un suo braccio (es. il destro): afferralo al polso/gomito o alla manica e tienilo stretto contro il tuo petto.",
+            "Intrappola la gamba dello stesso lato: il tuo piede sinistro passa all'esterno del suo piede destro e lo blocca.",
+            "Porta l'altro piede vicino al sedere e fai un ponte esplosivo in diagonale, sopra la spalla dal lato intrappolato.",
+            "Ruota con lui: finisci nella sua guardia chiusa. Rialza subito la postura."
+          ],
+          "dettagli_chiave": [
+            "Braccio e gamba dello stesso lato: così non ha appoggio da quella parte.",
+            "Il ponte va in diagonale verso la spalla dal lato intrappolato, non verso il soffitto.",
+            "Funziona meglio quando si piega in avanti o ha le mani al tuo collo."
+          ],
+          "errori_comuni": [
+            "Spingere sul petto con le braccia tese (armlock).",
+            "Fare il ponte senza aver intrappolato il braccio: mette la mano e resta sopra.",
+            "Ponte dritto e lento."
+          ],
+          "sicurezza": "Non spingere a braccia tese chi ti sta sopra: è il modo classico di regalare l'armlock.",
+          "collegamenti": [
+            "bridge",
+            "mount",
+            "elbow-knee-escape",
+            "closed-guard-posture-top"
+          ],
+          "video": [
+            {
+              "titolo": "La Sola Uscita dalla Monta che DEVI Conoscere",
+              "url": "https://www.youtube.com/watch?v=moi1ZBeubWo",
+              "canale": "Open Dojo | Carmelo Guglielmino",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "How To Escape the Mount. Upa Trap And Roll BJJ Mount Escape",
+              "url": "https://www.youtube.com/watch?v=RbxKgjjRZeY",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Pure Art BJJ Portsmouth - Brazilian Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "upa trap and roll mount escape BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=upa+trap+and+roll+mount+escape+BJJ",
+          "youtube_query_it": "Meraki Dojo uscita dalla monta upa",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+uscita+dalla+monta+upa",
+          "illustrazione": "A sotto in monta con le anche sollevate in ponte diagonale; braccio destro di B intrappolato al petto di A, piede di A all'esterno del piede di B; B che cade di lato."
+        },
+        {
+          "id": "elbow-knee-escape",
+          "nome": "Fuga dalla monta gomito-ginocchio",
+          "nomi_alternativi": [
+            "Fuga de quadril da montada",
+            "Elbow-knee escape",
+            "Shrimp escape from mount"
+          ],
+          "categoria": "fuga",
+          "livello": 1,
+          "obiettivo": "Uscire dalla monta rimettendo le gambe tra te e l'avversario fino a recuperare la guardia.",
+          "passaggi": [
+            "Proteggi collo e braccia. Fai un piccolo ponte per alleggerire il suo peso.",
+            "Gira sul fianco (es. destro) e metti gomito e mano davanti al suo ginocchio sinistro (telaio: gomito vicino al tuo ginocchio).",
+            "Passo dell'anca: spingi le anche indietro e infila il ginocchio destro sotto la sua gamba, dentro, tra i corpi.",
+            "Intrappola la sua gamba con le tue: sei in mezza guardia.",
+            "Gira sull'altro fianco, ripeti il passo dell'anca dall'altro lato e libera anche l'altra gamba: guardia chiusa."
+          ],
+          "dettagli_chiave": [
+            "Gomito e ginocchio si 'cercano': lo spazio tra loro va chiuso, il gomito blocca il suo ginocchio.",
+            "Le anche si muovono, le braccia fanno solo telaio (non spingono a braccia tese).",
+            "È la fuga più affidabile contro chi ha la monta bassa e stabile; si combina con l'upa."
+          ],
+          "errori_comuni": [
+            "Restare piatti sulla schiena.",
+            "Spingere il suo petto con le braccia tese.",
+            "Fare il passo dell'anca senza prima girarsi sul fianco."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "shrimp",
+            "upa-escape",
+            "half-guard",
+            "closed-guard",
+            "mount"
+          ],
+          "video": [
+            {
+              "titolo": "Knee-Elbow Escape from Mount - Grappling Fundamentals",
+              "url": "https://www.youtube.com/watch?v=SLecLzOCVNc",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "CORE MMA",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Breakdown: How to do the Elbow Knee Escape from Bottom Mount",
+              "url": "https://www.youtube.com/watch?v=_D_Sl_OHii4",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Ritchie Yip",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "elbow knee escape from mount BJJ fundamentals",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=elbow+knee+escape+from+mount+BJJ+fundamentals",
+          "youtube_query_it": "Meraki Dojo uscita dalla monta gomito ginocchio",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+uscita+dalla+monta+gomito+ginocchio",
+          "illustrazione": "A sotto in monta girato sul fianco destro, gomito destro contro il ginocchio sinistro di B, ginocchio destro di A che entra sotto la gamba di B."
+        },
+        {
+          "id": "side-control-escape",
+          "nome": "Fuga dal cento chili (recupero della guardia)",
+          "nomi_alternativi": [
+            "Saída dos 100 kg",
+            "Side control escape",
+            "Shrimp to guard"
+          ],
+          "categoria": "fuga",
+          "livello": 1,
+          "obiettivo": "Uscire dal cento chili creando spazio con i telai e rimettendo il ginocchio in mezzo per tornare in guardia.",
+          "passaggi": [
+            "Telai: avambraccio lontano contro il suo collo/spalla, mano vicina sulla sua anca. Gomiti vicini al corpo.",
+            "Piedi a terra vicini al sedere.",
+            "Ponte verso di lui per spostarlo, poi subito passo dell'anca lontano da lui creando spazio.",
+            "Infila il ginocchio vicino (quello più vicino a lui) nello spazio tra te e lui, davanti alla sua anca.",
+            "Continua a muovere le anche e porta l'altra gamba intorno: recuperi mezza guardia o guardia chiusa."
+          ],
+          "dettagli_chiave": [
+            "Mai a braccia tese: i telai sono strutture ossee (avambracci) che bloccano, non che spingono.",
+            "Ponte e passo dell'anca insieme: il ponte crea lo spazio, il gamberetto lo usa.",
+            "Non girarti a pancia in giù dando la schiena."
+          ],
+          "errori_comuni": [
+            "Abbracciare il collo dell'avversario e restare lì.",
+            "Spingere con le braccia tese (americana / armlock).",
+            "Fare il passo dell'anca con i piedi lontani."
+          ],
+          "sicurezza": null,
+          "collegamenti": [
+            "shrimp",
+            "bridge",
+            "side-control",
+            "closed-guard",
+            "half-guard"
+          ],
+          "video": [
+            {
+              "titolo": "DIFESA e RECUPERO della GUARDIA - Brazilian jiu jitsu",
+              "url": "https://www.youtube.com/watch?v=vyLT1DXINwA",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Shrimp Escape From Side Control into Closed Guard | Intro To Self Defense | Procel BJJ",
+              "url": "https://www.youtube.com/watch?v=ZzOqifoQ_TM",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Procel Brazilian Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "side control escape shrimp to guard BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=side+control+escape+shrimp+to+guard+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo uscita dal cento chili recupero guardia",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+uscita+dal+cento+chili+recupero+guardia",
+          "illustrazione": "A sotto nel cento chili sul fianco, avambraccio contro il collo di B e mano sulla sua anca, ginocchio di A che entra tra i due corpi."
+        },
+        {
+          "id": "back-escape",
+          "nome": "Fuga dalla schiena (base)",
+          "nomi_alternativi": [
+            "Saída das costas",
+            "Back escape"
+          ],
+          "categoria": "fuga",
+          "livello": 3,
+          "obiettivo": "Proteggere il collo e scivolare di lato per uscire dalla presa della schiena.",
+          "passaggi": [
+            "Prima priorità: proteggi il collo con entrambe le mani (mento giù, mani a difesa del bavero/collo).",
+            "Scivola con le spalle a terra verso il lato del braccio che passa SOPRA la tua spalla (lato opposto all'underhook).",
+            "Porta le spalle e la schiena sul tatami, fuori dal suo controllo.",
+            "Togli il gancio da quel lato con la mano o spingendolo con il piede.",
+            "Gira verso di lui e recupera la guardia o arriva sopra."
+          ],
+          "dettagli_chiave": [
+            "Mani al collo sempre: senza strangolamento la schiena è solo una posizione scomoda.",
+            "Si scappa verso il lato del braccio sopra la spalla: dall'altro lato lui ha l'underhook che ti tiene.",
+            "Movimento piccolo e continuo, non esplosivo."
+          ],
+          "errori_comuni": [
+            "Abbassare le mani per togliere i ganci prima di aver protetto il collo.",
+            "Scappare verso il lato sbagliato (dentro il suo underhook).",
+            "Girarsi a pancia in giù verso il tatami."
+          ],
+          "sicurezza": "Se lo strangolamento è chiuso, batti: non provare a scappare con lo strangolamento già stretto.",
+          "collegamenti": [
+            "back-control",
+            "rear-naked-choke",
+            "half-guard"
+          ],
+          "video": [
+            {
+              "titolo": "Basic BJJ: How to Escape Back Control 101",
+              "url": "https://www.youtube.com/watch?v=-0tLm0nr3bE",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Cole Combat Science ",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "how to escape back control BJJ basics",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=how+to+escape+back+control+BJJ+basics",
+          "youtube_query_it": "Meraki Dojo uscita dalla schiena jiu jitsu",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+uscita+dalla+schiena+jiu+jitsu",
+          "illustrazione": "A seduto con B dietro che ha la presa della schiena; A tiene le mani al collo e scivola con le spalle verso il tatami di lato."
+        }
+      ]
+    },
+    {
+      "id": "sottomissioni",
+      "ordine": 11,
+      "titolo": "Sottomissioni base",
+      "descrizione": "Le finalizzazioni che ogni cintura bianca deve conoscere. Applicale sempre lentamente: il compagno deve avere il tempo di battere.",
+      "video_modulo": [
+        {
+          "titolo": "3 attacchi di BASE dalla GUARDIA CHIUSA nel Jiu Jitsu Brasiliano",
+          "url": "https://www.youtube.com/watch?v=8yPhI2Dt3ZE",
+          "canale": "Meraki Dojo",
+          "lingua": "it",
+          "verificato": true,
+          "verifica": "oEmbed YouTube: video esistente"
+        }
+      ],
+      "tecniche": [
+        {
+          "id": "americana",
+          "nome": "Leva americana",
+          "nomi_alternativi": [
+            "Americana",
+            "Keylock",
+            "Ude garami",
+            "Chave de ombro"
+          ],
+          "categoria": "sottomissione",
+          "livello": 1,
+          "obiettivo": "Leva alla spalla ruotando il braccio piegato dell'avversario verso il tatami, dalla monta o dal cento chili.",
+          "passaggi": [
+            "Dalla monta (o cento chili), il suo braccio (es. sinistro) è piegato a terra vicino alla testa, palmo in su, gomito a circa 90°.",
+            "Afferra il suo polso con la mano dello stesso lato (destra), palmo in giù, e inchiodalo al tatami. Peso sopra.",
+            "Il tuo braccio sinistro passa sotto il suo braccio (sotto il gomito/tricipite) e la mano afferra il tuo stesso polso destro (figura a 4).",
+            "Il tuo petto/spalla resta pesante sul suo petto; la testa vicino alla sua per base.",
+            "Fai scivolare la sua mano sul tatami verso le sue anche (come un pennello), poi solleva leggermente il suo gomito: la spalla ruota."
+          ],
+          "dettagli_chiave": [
+            "Il dorso della sua mano resta sempre a contatto con il tatami.",
+            "Il gomito resta piegato a circa 90°: se lo raddrizza, la leva non funziona.",
+            "Finalizzazione lenta: la leva alla spalla fa male tardi."
+          ],
+          "errori_comuni": [
+            "Lasciare che il polso si stacchi dal tatami.",
+            "Tirare con le braccia invece di far scorrere la mano e alzare il gomito.",
+            "Perdere la posizione sedendosi in alto mentre si attacca."
+          ],
+          "sicurezza": "Leva alla spalla: applicala lentamente e il compagno batta presto, il danno arriva prima del dolore.",
+          "collegamenti": [
+            "mount",
+            "side-control",
+            "kimura"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ Fundamentals: Americana from mount - Jojo Guarin",
+              "url": "https://www.youtube.com/watch?v=Jl5eBoDxiRY",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Jojo Guarin",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Beginners Tutorial - Americana from Mount",
+              "url": "https://www.youtube.com/watch?v=A8YWndNtnsU",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Chess Club Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Basics: Americana from Side Control",
+              "url": "https://www.youtube.com/watch?v=ThRkj0FHySs",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Ante Dzolic",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "americana from mount BJJ fundamentals",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=americana+from+mount+BJJ+fundamentals",
+          "youtube_query_it": "Meraki Dojo leva americana",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+leva+americana",
+          "illustrazione": "B in monta su A; il braccio sinistro di A è piegato a L sul tatami vicino alla testa, B tiene il polso con la destra e il braccio sinistro di B passa sotto il gomito di A afferrando il proprio polso."
+        },
+        {
+          "id": "kimura",
+          "nome": "Kimura",
+          "nomi_alternativi": [
+            "Kimura",
+            "Chave de ombro invertida",
+            "Gyaku ude garami",
+            "Reverse keylock"
+          ],
+          "categoria": "sottomissione",
+          "livello": 1,
+          "obiettivo": "Leva alla spalla ruotando il braccio piegato dell'avversario dietro la sua schiena; classica dalla guardia chiusa.",
+          "passaggi": [
+            "(Guardia chiusa) L'avversario appoggia una mano a terra (es. la destra) o la porti tu a terra rompendo la postura.",
+            "Afferra il suo polso destro con la tua mano sinistra.",
+            "Apri la guardia e siediti verso di lui; il tuo braccio destro passa sopra la sua spalla destra, sotto il suo braccio, e la mano afferra il tuo polso sinistro (figura a 4).",
+            "Torna giù sulla schiena tenendo il suo gomito incollato al tuo petto; la gamba dal lato del braccio attaccato passa sopra la sua schiena per impedirgli di rotolare.",
+            "Ruota il suo polso verso la sua nuca, mantenendo il gomito a circa 90°: la spalla ruota."
+          ],
+          "dettagli_chiave": [
+            "Il suo gomito resta piegato a 90° e incollato a te.",
+            "Usa tutto il corpo per ruotare, non solo le braccia.",
+            "Si fa anche dal cento chili e dal nord-sud; ed è la naturale continuazione dell'hip bump quando lui si difende."
+          ],
+          "errori_comuni": [
+            "Lasciare spazio tra il suo gomito e il tuo petto.",
+            "Tirare il braccio senza rompere la postura.",
+            "Torcere velocemente: rischio grave per la spalla."
+          ],
+          "sicurezza": "La kimura fa danni seri alla spalla: applicala lentamente, batti presto.",
+          "collegamenti": [
+            "closed-guard-bottom-control",
+            "hip-bump-sweep",
+            "americana",
+            "side-control",
+            "north-south"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ Beginners Tutorial - Kimura from Closed Guard",
+              "url": "https://www.youtube.com/watch?v=ZLsg4M0lHzA",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Chess Club Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Basic BJJ: Closed Guard Kimura and Hip Bump Sweep",
+              "url": "https://www.youtube.com/watch?v=ajwomc-qP2Y",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Cole Combat Science ",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "kimura from closed guard BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=kimura+from+closed+guard+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo kimura dalla guardia chiusa",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+kimura+dalla+guardia+chiusa",
+          "illustrazione": "A sotto in guardia, busto ruotato; tiene il polso destro di B con la sinistra, il braccio destro di A passa sopra la spalla di B e afferra il proprio polso; il braccio di B è piegato dietro la sua schiena."
+        },
+        {
+          "id": "armbar-guard",
+          "nome": "Armlock dalla guardia chiusa",
+          "nomi_alternativi": [
+            "Chave de braço / armlock da guarda",
+            "Armbar from guard",
+            "Juji gatame"
+          ],
+          "categoria": "sottomissione",
+          "livello": 1,
+          "obiettivo": "Iperestendere il gomito dell'avversario mettendo il suo braccio tra le tue gambe, partendo dalla guardia chiusa.",
+          "passaggi": [
+            "Controlla il braccio che vuoi attaccare (es. il suo destro): tienilo al polso/manica contro il tuo petto, gomito oltre la tua linea centrale.",
+            "Metti il piede sull'anca dal lato opposto al braccio (il tuo destro sulla sua anca sinistra) e spingi per ruotare il corpo di circa 90°.",
+            "La gamba dal lato del braccio (sinistra) passa sopra il suo viso; l'altra gamba sale alta sulla sua schiena, sotto l'ascella.",
+            "Stringi le ginocchia, tieni il suo polso al tuo petto con il pollice verso l'alto.",
+            "Solleva lentamente le anche: il gomito si estende contro il tuo bacino."
+          ],
+          "dettagli_chiave": [
+            "Angolo! Il tuo corpo deve essere quasi perpendicolare al suo.",
+            "Ginocchia strette: il suo braccio non deve poter scivolare via.",
+            "Il pollice dell'avversario verso il soffitto, gomito contro le tue anche."
+          ],
+          "errori_comuni": [
+            "Restare dritti sotto di lui senza ruotare.",
+            "Ginocchia aperte: estrae il braccio.",
+            "Sollevare le anche di colpo."
+          ],
+          "sicurezza": "L'armlock rompe il gomito in un attimo: alza le anche lentamente e il compagno batta presto.",
+          "collegamenti": [
+            "closed-guard-bottom-control",
+            "flower-sweep",
+            "triangle",
+            "armbar-mount"
+          ],
+          "video": [
+            {
+              "titolo": "Armlock da Guarda Fechada",
+              "url": "https://www.youtube.com/watch?v=QNOc4x-RzWc",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Basics: Closed Guard Armbar: Rafael Formiga Barbosa",
+              "url": "https://www.youtube.com/watch?v=E5ujDFTDZsg",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "TRITAC Martial Arts",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Basic Armbar from Closed Guard",
+              "url": "https://www.youtube.com/watch?v=iAwSyyVVOUY",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "BJJ Cheat Codes by Raymond Tan",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "armbar from closed guard BJJ beginner",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=armbar+from+closed+guard+BJJ+beginner",
+          "youtube_query_it": "Meraki Dojo armlock dalla guardia chiusa",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+armlock+dalla+guardia+chiusa",
+          "illustrazione": "A sulla schiena ruotato perpendicolare sotto B: gamba sinistra di A sopra il viso di B, gamba destra sulla schiena di B, braccio destro di B teso tra le cosce di A."
+        },
+        {
+          "id": "armbar-mount",
+          "nome": "Armlock dalla monta",
+          "nomi_alternativi": [
+            "Chave de braço da montada",
+            "Armbar from mount"
+          ],
+          "categoria": "sottomissione",
+          "livello": 2,
+          "obiettivo": "Iperestendere il gomito dell'avversario partendo dalla monta, girando di 90° e sedendoti accanto alla sua spalla.",
+          "passaggi": [
+            "Dalla monta alta, isola un braccio (es. il suo destro) che ti spinge o è sollevato: incollalo al tuo petto con entrambe le braccia.",
+            "Appoggia una mano sul suo petto/tatami per base e porta il piede dall'altro lato vicino alla sua testa.",
+            "Ruota di 90°: la gamba dal lato del braccio attaccato passa sopra il suo viso, e ti siedi vicinissimo alla sua spalla.",
+            "Stringi le ginocchia sul braccio, pollice verso l'alto, poi scendi indietro con la schiena sul tatami.",
+            "Solleva lentamente le anche tenendo il polso al petto."
+          ],
+          "dettagli_chiave": [
+            "Siediti attaccato alla sua spalla: lo spazio tra il tuo sedere e la sua spalla = fuga.",
+            "Mantieni il braccio incollato al petto per tutto il movimento.",
+            "Spesso arriva quando l'avversario spinge con le braccia tese da sotto."
+          ],
+          "errori_comuni": [
+            "Lasciare il braccio durante la rotazione.",
+            "Sedersi lontano dalla spalla.",
+            "Cadere indietro di colpo e finire l'armlock con violenza."
+          ],
+          "sicurezza": "Scendi indietro e solleva le anche in modo controllato.",
+          "collegamenti": [
+            "mount",
+            "armbar-guard",
+            "americana",
+            "knee-on-belly"
+          ],
+          "video": [
+            {
+              "titolo": "Beginning Jiu Jitsu Moves: Basic Arm Bar from Mount",
+              "url": "https://www.youtube.com/watch?v=TTAZk2Whbwo",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Submissions101",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Arm Bar from Mount - Basic BJJ",
+              "url": "https://www.youtube.com/watch?v=6W1pCW0Eh6g",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "AMAZIN BJJ",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "armbar from mount BJJ beginners",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=armbar+from+mount+BJJ+beginners",
+          "youtube_query_it": "Meraki Dojo armlock dalla monta",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+armlock+dalla+monta",
+          "illustrazione": "A sdraiato sulla schiena; B seduto vicino alla spalla destra di A, gamba sinistra di B sopra il viso di A, braccio destro di A teso tra le cosce di B."
+        },
+        {
+          "id": "triangle",
+          "nome": "Triangolo",
+          "nomi_alternativi": [
+            "Triângulo",
+            "Triangle choke",
+            "Sankaku jime"
+          ],
+          "categoria": "sottomissione",
+          "livello": 2,
+          "obiettivo": "Strangolare l'avversario chiudendo collo e un braccio dentro un triangolo formato dalle tue gambe.",
+          "passaggi": [
+            "(Guardia chiusa) Serve un braccio dell'avversario dentro e uno fuori dalle tue gambe: spingi un suo braccio (es. il destro) verso il suo petto o sul tatami tra le tue gambe.",
+            "La gamba dal lato del braccio fuori (la destra) sale sopra la sua spalla, lo stinco va di traverso dietro la sua nuca.",
+            "Tira giù la sua testa, afferra la tua caviglia/stinco e incastra la caviglia destra dietro il ginocchio sinistro (triangolo).",
+            "Crea angolo: ruota il corpo di circa 30-45° verso il lato della gamba che sta sul collo (puoi afferrare la sua gamba da quel lato).",
+            "Porta il suo braccio intrappolato oltre la tua linea centrale, tira giù la testa e stringi le ginocchia."
+          ],
+          "dettagli_chiave": [
+            "Un braccio dentro, uno fuori: con entrambe le braccia dentro o fuori non funziona.",
+            "L'angolo è tutto: senza angolo il triangolo è una presa scomoda, non uno strangolamento.",
+            "Lo strangolamento è sulla carotide: il suo stesso braccio da un lato e la tua coscia dall'altro."
+          ],
+          "errori_comuni": [
+            "Restare dritti senza angolo.",
+            "Lasciare la sua postura alta (alza e si libera).",
+            "Incastrare il piede dietro il ginocchio troppo corto (il piede, non la caviglia)."
+          ],
+          "sicurezza": "Strangolamento: batti appena è stretto. Chi attacca non 'tira la testa' a strattoni: stress al collo.",
+          "collegamenti": [
+            "closed-guard-bottom-control",
+            "armbar-guard",
+            "closed-guard"
+          ],
+          "video": [
+            {
+              "titolo": "BJJ Basics - Triangle Choke from Closed Guard",
+              "url": "https://www.youtube.com/watch?v=OM9x-NPEPhE",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Senpai Annam",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ for Beginners - Guard - Triangle Choke",
+              "url": "https://www.youtube.com/watch?v=k54daRsX3co",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Global Martial Arts University",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "triangle choke from closed guard BJJ basics",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=triangle+choke+from+closed+guard+BJJ+basics",
+          "youtube_query_it": "Meraki Dojo strangolamento triangolo guardia",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+strangolamento+triangolo+guardia",
+          "illustrazione": "A sulla schiena ad angolo, gambe incrociate a triangolo intorno al collo e al braccio destro di B; B piegato in avanti con la testa intrappolata."
+        },
+        {
+          "id": "rear-naked-choke",
+          "nome": "Strangolamento da dietro",
+          "nomi_alternativi": [
+            "Mata-leão",
+            "Rear naked choke (RNC)",
+            "Hadaka jime"
+          ],
+          "categoria": "sottomissione",
+          "livello": 1,
+          "obiettivo": "Strangolare dalla presa della schiena chiudendo il collo dell'avversario tra braccio e avambraccio.",
+          "passaggi": [
+            "Dalla presa della schiena (seatbelt e ganci), il braccio che passa sopra la spalla scivola intorno al collo.",
+            "La piega del gomito va esattamente sotto il suo mento (al centro), il bicipite e l'avambraccio ai lati del collo.",
+            "La mano del braccio che strangola afferra il bicipite dell'altro braccio.",
+            "La mano dell'altro braccio va dietro la sua testa (o sulla tua spalla).",
+            "Testa incollata alla sua; stringi i gomiti uno verso l'altro ed espandi il petto."
+          ],
+          "dettagli_chiave": [
+            "Gomito sotto il mento: se finisci sulla mandibola diventa un'inutile compressione della faccia.",
+            "Lo strangolamento è ai lati del collo (carotidi), non sulla trachea.",
+            "Tieni i ganci: senza controllo del corpo si gira e scappa."
+          ],
+          "errori_comuni": [
+            "Mettere il braccio sulla mascella e tirare (crank).",
+            "Lasciare i ganci per stringere.",
+            "Stringere con la sola forza delle braccia senza espandere il petto."
+          ],
+          "sicurezza": "Strangolamento rapido: lascia SUBITO al tap. Se il compagno non risponde, molla e chiama il professore.",
+          "collegamenti": [
+            "back-control",
+            "back-escape"
+          ],
+          "video": [
+            {
+              "titolo": "Presa della schiena e strangolamento - BJJ Mestre BATATINHA #jiujitsu #bjj",
+              "url": "https://www.youtube.com/watch?v=hkf5AVJ4FjY",
+              "canale": "Meraki Dojo",
+              "lingua": "it",
+              "verificato": true,
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "Back Choke / Rear Naked Choke - BJJ Fundamentals",
+              "url": "https://www.youtube.com/watch?v=T6KFE37K07s",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "CORE MMA",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "BJJ Basics: Rear Naked Choke",
+              "url": "https://www.youtube.com/watch?v=p4mUFJyV2zk",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Kayfabe Jiu-Jitsu",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "rear naked choke BJJ fundamentals",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=rear+naked+choke+BJJ+fundamentals",
+          "youtube_query_it": "Meraki Dojo mata leão strangolamento da dietro",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+mata+le%C3%A3o+strangolamento+da+dietro",
+          "illustrazione": "A dietro B con i ganci; il braccio destro di A circonda il collo di B con la piega del gomito sotto il mento, la mano destra afferra il bicipite sinistro, mano sinistra dietro la testa di B."
+        },
+        {
+          "id": "cross-collar-choke",
+          "nome": "Strangolamento incrociato col bavero",
+          "nomi_alternativi": [
+            "Estrangulamento cruzado",
+            "Cross collar choke",
+            "Juji jime"
+          ],
+          "categoria": "sottomissione",
+          "livello": 2,
+          "obiettivo": "Strangolare usando il bavero del gi dell'avversario con le mani incrociate, dalla monta o dalla guardia (solo gi).",
+          "passaggi": [
+            "(Monta) Con una mano apri il suo bavero; l'altra mano entra il più in profondità possibile dietro il collo: quattro dita dentro, pollice fuori.",
+            "Seconda mano: afferra il bavero opposto (pollice dentro o dita dentro a seconda della variante), sempre in profondità, incrociando sopra la prima.",
+            "I polsi devono finire ai lati del suo collo.",
+            "Abbassa il petto/la testa verso il tatami e apri i gomiti verso l'esterno (come remare), avvicinando i polsi.",
+            "Lo strangolamento stringe le carotidi: niente forza bruta, è una questione di profondità delle prese."
+          ],
+          "dettagli_chiave": [
+            "Profondità della prima mano: se è superficiale non strangola.",
+            "Gomiti larghi e testa giù: la forza viene dalla schiena, non dai bicipiti.",
+            "Mantieni la base della monta (ginocchia strette ai suoi fianchi) mentre stringi."
+          ],
+          "errori_comuni": [
+            "Prima presa superficiale sul davanti del bavero.",
+            "Tirare verso di te con i gomiti stretti.",
+            "Perdere la monta perché ti concentri solo sulle mani."
+          ],
+          "sicurezza": "Strangolamento: lascia subito al tap. Funziona solo nel gi.",
+          "collegamenti": [
+            "mount",
+            "closed-guard-bottom-control",
+            "grips-basic"
+          ],
+          "video": [
+            {
+              "titolo": "Roger Gracie Teaches his Cross Choke from Mount - Estrangulamento da Montada",
+              "url": "https://www.youtube.com/watch?v=ikxi5KRfKFI",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "luizsacchi",
+              "verifica": "oEmbed YouTube: video esistente"
+            },
+            {
+              "titolo": "ROGER GRACIE Shows How To Do the Perfect Cross Choke From Mount",
+              "url": "https://www.youtube.com/watch?v=8wLWTw8G0c0",
+              "lingua": "en",
+              "verificato": true,
+              "canale": "Bernardo Faria BJJ Fanatics",
+              "verifica": "oEmbed YouTube: video esistente"
+            }
+          ],
+          "youtube_query": "cross collar choke from mount BJJ",
+          "youtube_search_url": "https://www.youtube.com/results?search_query=cross+collar+choke+from+mount+BJJ",
+          "youtube_query_it": "Meraki Dojo strangolamento incrociato bavero",
+          "youtube_search_url_it": "https://www.youtube.com/results?search_query=Meraki+Dojo+strangolamento+incrociato+bavero",
+          "illustrazione": "B in monta su A, mani incrociate in profondità nei baveri di A ai lati del collo, gomiti aperti e testa di B abbassata vicino alla testa di A."
+        }
+      ]
+    }
+  ],
+  "glossario": [
+    {
+      "termine": "Oss / Osu",
+      "lingua": "giapponese / gergo",
+      "significato": "Saluto e assenso informale: 'ok', 'ho capito', 'grazie'."
+    },
+    {
+      "termine": "Tatami / Tatame",
+      "lingua": "giapponese / portoghese",
+      "significato": "Il tappeto su cui ci si allena."
+    },
+    {
+      "termine": "Gi / Kimono",
+      "lingua": "giapponese / portoghese",
+      "significato": "La divisa: giacca, pantaloni e cintura."
+    },
+    {
+      "termine": "No-Gi / Sem kimono",
+      "lingua": "inglese / portoghese",
+      "significato": "Allenamento senza kimono, con rashguard e pantaloncini."
+    },
+    {
+      "termine": "Faixa",
+      "lingua": "portoghese",
+      "significato": "Cintura (faixa branca = cintura bianca, azul = blu, roxa = viola, marrom = marrone, preta = nera)."
+    },
+    {
+      "termine": "Grau / Stripe",
+      "lingua": "portoghese / inglese",
+      "significato": "Barretta (grado) sulla cintura."
+    },
+    {
+      "termine": "Professor / Mestre",
+      "lingua": "portoghese",
+      "significato": "Istruttore (di solito cintura nera) / maestro di alto grado."
+    },
+    {
+      "termine": "Rola / Rolar / Rolling",
+      "lingua": "portoghese / inglese",
+      "significato": "Sparring libero a terra."
+    },
+    {
+      "termine": "Drill",
+      "lingua": "inglese",
+      "significato": "Ripetizione di una tecnica o di un movimento con un compagno che collabora."
+    },
+    {
+      "termine": "Base",
+      "lingua": "portoghese / italiano",
+      "significato": "Equilibrio e stabilità del corpo."
+    },
+    {
+      "termine": "Postura",
+      "lingua": "portoghese / italiano",
+      "significato": "Allineamento di schiena e testa (es. postura dentro la guardia)."
+    },
+    {
+      "termine": "Kuzushi",
+      "lingua": "giapponese",
+      "significato": "Sbilanciamento dell'avversario."
+    },
+    {
+      "termine": "Ukemi",
+      "lingua": "giapponese",
+      "significato": "Tecniche di caduta."
+    },
+    {
+      "termine": "Pegada / Grip",
+      "lingua": "portoghese / inglese",
+      "significato": "Presa (sul gi o sul corpo)."
+    },
+    {
+      "termine": "Gola",
+      "lingua": "portoghese",
+      "significato": "Bavero/collo del gi."
+    },
+    {
+      "termine": "Manga",
+      "lingua": "portoghese",
+      "significato": "Manica del gi."
+    },
+    {
+      "termine": "Queda / Takedown",
+      "lingua": "portoghese / inglese",
+      "significato": "Proiezione: portare l'avversario a terra."
+    },
+    {
+      "termine": "Puxar para a guarda / Pull guard",
+      "lingua": "portoghese / inglese",
+      "significato": "Tirare la guardia: sedersi portando l'avversario nella propria guardia."
+    },
+    {
+      "termine": "Guarda / Guard",
+      "lingua": "portoghese / inglese",
+      "significato": "Guardia: chi sta sotto controlla chi sta sopra con le gambe."
+    },
+    {
+      "termine": "Guarda fechada / Closed guard",
+      "lingua": "portoghese / inglese",
+      "significato": "Guardia chiusa: caviglie incrociate dietro la schiena dell'avversario."
+    },
+    {
+      "termine": "Meia guarda / Half guard",
+      "lingua": "portoghese / inglese",
+      "significato": "Mezza guardia: una gamba dell'avversario intrappolata."
+    },
+    {
+      "termine": "Guarda aberta / Open guard",
+      "lingua": "portoghese / inglese",
+      "significato": "Guardia aperta: gambe non incrociate, controllo con piedi e prese."
+    },
+    {
+      "termine": "Passagem de guarda / Guard pass",
+      "lingua": "portoghese / inglese",
+      "significato": "Passaggio di guardia: superare le gambe di chi sta sotto (3 punti)."
+    },
+    {
+      "termine": "Raspagem / Sweep",
+      "lingua": "portoghese / inglese",
+      "significato": "Ribaltamento dalla guardia, finendo sopra (2 punti)."
+    },
+    {
+      "termine": "Finalização / Submission",
+      "lingua": "portoghese / inglese",
+      "significato": "Sottomissione: leva o strangolamento che costringe a battere."
+    },
+    {
+      "termine": "Bater / Tap",
+      "lingua": "portoghese / inglese",
+      "significato": "Battere: segnale di resa."
+    },
+    {
+      "termine": "Montada / Mount",
+      "lingua": "portoghese / inglese",
+      "significato": "Monta: seduto sul torso dell'avversario (4 punti)."
+    },
+    {
+      "termine": "Cem quilos / 100 kg / Side control",
+      "lingua": "portoghese / inglese",
+      "significato": "Cento chili: controllo laterale petto su petto."
+    },
+    {
+      "termine": "Joelho na barriga / Knee on belly",
+      "lingua": "portoghese / inglese",
+      "significato": "Ginocchio sulla pancia (2 punti)."
+    },
+    {
+      "termine": "Norte-sul / North-south",
+      "lingua": "portoghese / inglese",
+      "significato": "Nord-sud: controllo testa contro testa in direzione opposta."
+    },
+    {
+      "termine": "Pegada nas costas / Back control",
+      "lingua": "portoghese / inglese",
+      "significato": "Presa della schiena con i ganci (4 punti)."
+    },
+    {
+      "termine": "Ganchos / Hooks",
+      "lingua": "portoghese / inglese",
+      "significato": "Ganci: talloni all'interno delle cosce dell'avversario nella presa della schiena."
+    },
+    {
+      "termine": "Seatbelt",
+      "lingua": "inglese",
+      "significato": "'Cintura di sicurezza': un braccio sopra la spalla e uno sotto l'ascella con le mani unite, nella presa della schiena."
+    },
+    {
+      "termine": "Underhook",
+      "lingua": "inglese",
+      "significato": "Braccio che passa sotto l'ascella dell'avversario."
+    },
+    {
+      "termine": "Overhook",
+      "lingua": "inglese",
+      "significato": "Braccio che passa sopra il braccio dell'avversario e lo intrappola."
+    },
+    {
+      "termine": "Cross-face",
+      "lingua": "inglese",
+      "significato": "Avambraccio/spalla sotto il viso dell'avversario per girargli la testa e controllarlo."
+    },
+    {
+      "termine": "Frame / Telaio",
+      "lingua": "inglese / italiano",
+      "significato": "Struttura di braccia (avambracci) usata per bloccare e creare spazio."
+    },
+    {
+      "termine": "Fuga de quadril / Shrimp",
+      "lingua": "portoghese / inglese",
+      "significato": "Passo dell'anca, 'gamberetto'."
+    },
+    {
+      "termine": "Upa / Bridge",
+      "lingua": "portoghese / inglese",
+      "significato": "Ponte con le anche; anche la fuga dalla monta omonima."
+    },
+    {
+      "termine": "Levantada técnica / Technical stand-up",
+      "lingua": "portoghese / inglese",
+      "significato": "Alzata tecnica."
+    },
+    {
+      "termine": "Chave de braço / Armlock / Armbar",
+      "lingua": "portoghese / inglese",
+      "significato": "Leva al gomito (iperestensione)."
+    },
+    {
+      "termine": "Americana / Keylock",
+      "lingua": "portoghese / inglese",
+      "significato": "Leva alla spalla con il braccio piegato verso il tatami."
+    },
+    {
+      "termine": "Kimura",
+      "lingua": "giapponese / BJJ",
+      "significato": "Leva alla spalla con il braccio piegato dietro la schiena (dal judoka Masahiko Kimura)."
+    },
+    {
+      "termine": "Triângulo / Triangle",
+      "lingua": "portoghese / inglese",
+      "significato": "Strangolamento con le gambe a triangolo intorno a collo e braccio."
+    },
+    {
+      "termine": "Mata-leão / Rear naked choke",
+      "lingua": "portoghese / inglese",
+      "significato": "Strangolamento da dietro ('ammazza-leone')."
+    },
+    {
+      "termine": "Estrangulamento / Choke",
+      "lingua": "portoghese / inglese",
+      "significato": "Strangolamento."
+    },
+    {
+      "termine": "Pontos / Points",
+      "lingua": "portoghese / inglese",
+      "significato": "Punti in gara."
+    },
+    {
+      "termine": "Vantagem / Advantage",
+      "lingua": "portoghese / inglese",
+      "significato": "Vantaggio: quasi-punto per una posizione/attacco quasi riuscito."
+    },
+    {
+      "termine": "Punição / Penalty",
+      "lingua": "portoghese / inglese",
+      "significato": "Penalità (es. per passività o tecniche vietate)."
+    },
+    {
+      "termine": "Combate / Luta",
+      "lingua": "portoghese",
+      "significato": "Incontro, combattimento."
+    }
+  ],
+  "percorso": [
+    {
+      "settimana": 1,
+      "focus": "Sicurezza e movimenti: come battere, cadere, gamberetto, ponte, alzata tecnica. Etichetta e prime parole.",
+      "tecniche": [
+        "etiquette",
+        "gi-nogi",
+        "tap",
+        "injury-prevention",
+        "ukemi-back",
+        "ukemi-side",
+        "shrimp",
+        "bridge",
+        "technical-standup"
+      ]
+    },
+    {
+      "settimana": 2,
+      "focus": "Mappa delle posizioni e prima fuga: riconoscere guardia chiusa, monta, cento chili; scappare dalla monta con l'upa. In piedi: postura, prese, tirare la guardia.",
+      "tecniche": [
+        "ibjjf-points",
+        "closed-guard",
+        "mount",
+        "side-control",
+        "upa-escape",
+        "stance",
+        "grips-basic",
+        "pull-guard"
+      ]
+    },
+    {
+      "settimana": 3,
+      "focus": "Guardia chiusa da entrambi i lati: postura sopra, rompere la postura sotto; primi attacchi kimura e armlock.",
+      "tecniche": [
+        "closed-guard-posture-top",
+        "closed-guard-bottom-control",
+        "kimura",
+        "armbar-guard",
+        "forward-roll"
+      ]
+    },
+    {
+      "settimana": 4,
+      "focus": "Sweep e apertura della guardia: hip bump (con combo kimura), forbice; aprire la guardia in ginocchio.",
+      "tecniche": [
+        "hip-bump-sweep",
+        "scissor-sweep",
+        "closed-guard-open-kneeling",
+        "elbow-knee-escape"
+      ]
+    },
+    {
+      "settimana": 5,
+      "focus": "Attaccare dalla monta e difendersi da sotto: americana, armlock dalla monta, strangolamento col bavero; fuga gomito-ginocchio.",
+      "tecniche": [
+        "mount",
+        "americana",
+        "armbar-mount",
+        "cross-collar-choke",
+        "elbow-knee-escape",
+        "upa-escape"
+      ]
+    },
+    {
+      "settimana": 6,
+      "focus": "Cento chili e transizioni: tenere il cento chili, scappare, ginocchio sulla pancia, nord-sud, americana/kimura dal cento chili.",
+      "tecniche": [
+        "side-control",
+        "side-control-escape",
+        "knee-on-belly",
+        "north-south",
+        "americana",
+        "kimura"
+      ]
+    },
+    {
+      "settimana": 7,
+      "focus": "Passaggi di guardia e mezza guardia: aprire in piedi, toreando, knee slice; capire la mezza guardia da sopra e da sotto.",
+      "tecniche": [
+        "closed-guard-open-standing",
+        "toreando",
+        "knee-slice",
+        "half-guard",
+        "triangle"
+      ]
+    },
+    {
+      "settimana": 8,
+      "focus": "Schiena e in piedi: presa della schiena, mata-leão, fuga dalla schiena; sbilanciamento, osoto gari, double leg e sprawl; flower sweep. Ripasso generale.",
+      "tecniche": [
+        "back-control",
+        "rear-naked-choke",
+        "back-escape",
+        "kuzushi",
+        "osoto-gari",
+        "double-leg",
+        "sprawl",
+        "flower-sweep"
+      ]
+    }
+  ],
+  "come_ripassare": [
+    "Subito dopo la lezione (2 minuti): segna nell'app la tecnica vista e scrivi UN dettaglio che il professore ha ripetuto.",
+    "Il giorno dopo: rileggi la scheda e guarda il video una volta a velocità normale e una a 0,75x, concentrandoti solo sui 'dettagli chiave'.",
+    "Visualizzazione: chiudi gli occhi e ripassa i passaggi numerati dicendoli ad alta voce, da entrambi i lati.",
+    "Solo drill 10 minuti al giorno a casa: gamberetto, ponte, alzata tecnica, cadute (su un tappeto morbido).",
+    "Prima della lezione successiva: rileggi errori comuni e sicurezza della tecnica che pensi di rivedere.",
+    "In sparring scegli UN obiettivo per sera (es. 'oggi provo solo l'upa'), non tutto insieme.",
+    "Una volta a settimana ripassa il percorso: cosa ti è riuscito in sparring, cosa no, e chiedi al professore 1 domanda precisa."
+  ]
+}
